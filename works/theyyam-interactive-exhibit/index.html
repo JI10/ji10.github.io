@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theyyam Interactive Exhibit - Balaji Ramasamy</title>
+  <meta name="description" content="A cultural experience project exploring traditional Kerala art through interactive installation.">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="site-nav">
+  <div class="container">
+    <a href="/" class="site-logo">Balaji Ramasamy</a>
+    
+    
+    <ul class="nav-links desktop-menu">
+      <li><a href="/work/" class="active">Work</a></li>
+      <li><a href="/teach/" class="">Teach</a></li>
+      <li><a href="/information/" class="">Information</a></li>
+    </ul>
+    
+    
+    <button class="mobile-menu-button" aria-label="Toggle menu">
+      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  
+  
+  <div class="mobile-menu">
+    <div class="container">
+      <ul class="mobile-menu-links">
+        <li><a href="/work/" class="active">Work</a></li>
+        <li><a href="/teach/" class="">Teach</a></li>
+        <li><a href="/information/" class="">Information</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('active');
+        menuButton.classList.toggle('active');
+      });
+    }
+  });
+</script>
+
+  
+  <main>
+    
+<div class="container" style="padding-top: 48px; padding-bottom: 80px;">
+  
+  <a href="/work/" class="btn-link btn-back" style="margin-bottom: 64px;">Back to Work</a>
+
+  
+  
+  
+  
+  <div class="detail-meta-inline">
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Role:</span>
+      <span class="meta-value">Interaction Designer &amp; Technologist</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Type:</span>
+      <span class="meta-value">Installation / Cultural Heritage</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Year:</span>
+      <span class="meta-value">2019</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Duration:</span>
+      <span class="meta-value">Sep 2019 - Dec 2019</span>
+    </div>
+    
+
+    
+  </div>
+  
+
+  
+  
+  <h1 class="detail-title">Theyyam Interactive Exhibit</h1>
+  
+
+  
+  
+  <p class="detail-description">A cultural experience project exploring traditional Kerala art through interactive installation.</p>
+  
+
+  
+
+  
+    
+    <div class="detail-linear-layout">
+      
+      
+      <div class="detail-content-text">
+        <p>Theyyam is a traditional ritual art form from Kerala, India, that combines dance, music, and elaborate costumes. This project aimed to create an interactive installation that introduces this rich cultural heritage to contemporary audiences.</p>
+<p>The installation used motion sensors and interactive projections to let visitors explore different aspects of Theyyam���from the intricate costumes and face paintings to the rhythmic movements and musical elements.</p>
+<p>Through extensive research into Theyyam traditions and consultations with practitioners, I designed an experience that was both respectful to the art form and engaging for modern audiences.</p>
+<p>The project combined physical computing, projection mapping, and thoughtful interaction design to create an immersive cultural experience.</p>
+
+      </div>
+
+      
+      
+      <div class="detail-section">
+        <h3 class="detail-subheading">Tools & Technologies</h3>
+        <div class="detail-tags">
+          Arduino, Processing, Physical Computing, Interaction Design, Cultural Research
+        </div>
+      </div>
+      
+
+      
+      
+      <div class="detail-section">
+        <h3 class="detail-subheading">Outcomes & Impact</h3>
+        <ul class="detail-list">
+          
+          <li>Exhibited at Kerala State Institute of Design cultural showcase</li>
+          
+          <li>Engaged over 500 visitors during the exhibition period</li>
+          
+          <li>Positive feedback from Theyyam practitioners and cultural experts</li>
+          
+          <li>Featured in local media coverage of innovative cultural preservation</li>
+          
+        </ul>
+      </div>
+      
+
+    </div>
+  
+
+</div>
+
+  </main>
+  
+  <footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2024 Balaji Ramasamy</p>
+  </div>
+</footer>
+
+  
+  <!-- Parallax effect script -->
+  <script>
+    // Simple parallax effect for homepage hero
+    if (document.querySelector('.parallax-hero')) {
+      const background = document.querySelector('[data-parallax="background"]');
+      const content = document.querySelector('[data-parallax="content"]');
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      
+      window.addEventListener('scroll', function() {
+        const scrollY = window.scrollY;
+        
+        // Parallax effect
+        if (background) {
+          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
+        }
+        if (content) {
+          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
+        }
+        
+        // Fade out scroll indicator
+        if (scrollIndicator) {
+          const opacity = Math.max(0, 1 - (scrollY / 200));
+          scrollIndicator.style.opacity = opacity;
+        }
+      });
+    }
+  </script>
+</body>
+</html>

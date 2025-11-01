@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Echo - Therapy Aid for Dysarthria - Balaji Ramasamy</title>
+  <meta name="description" content="A game-based therapeutic system designed for children with dysarthria that empowers self-initiated and independent practice.">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="site-nav">
+  <div class="container">
+    <a href="/" class="site-logo">Balaji Ramasamy</a>
+    
+    
+    <ul class="nav-links desktop-menu">
+      <li><a href="/work/" class="active">Work</a></li>
+      <li><a href="/teach/" class="">Teach</a></li>
+      <li><a href="/information/" class="">Information</a></li>
+    </ul>
+    
+    
+    <button class="mobile-menu-button" aria-label="Toggle menu">
+      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  
+  
+  <div class="mobile-menu">
+    <div class="container">
+      <ul class="mobile-menu-links">
+        <li><a href="/work/" class="active">Work</a></li>
+        <li><a href="/teach/" class="">Teach</a></li>
+        <li><a href="/information/" class="">Information</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('active');
+        menuButton.classList.toggle('active');
+      });
+    }
+  });
+</script>
+
+  
+  <main>
+    
+<div class="container" style="padding-top: 48px; padding-bottom: 80px;">
+  
+  <a href="/work/" class="btn-link btn-back" style="margin-bottom: 64px;">Back to Work</a>
+
+  
+  
+  
+  
+  <div class="detail-meta-inline">
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Role:</span>
+      <span class="meta-value">Interaction Designer &amp; Researcher</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Type:</span>
+      <span class="meta-value">Healthcare / Interaction Design</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Year:</span>
+      <span class="meta-value">2020</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Duration:</span>
+      <span class="meta-value">Jan 2020 - Jun 2020</span>
+    </div>
+    
+
+    
+  </div>
+  
+
+  
+  
+  <h1 class="detail-title">Echo - Therapy Aid for Dysarthria</h1>
+  
+
+  
+  
+  <p class="detail-description">A game-based therapeutic system designed for children with dysarthria that empowers self-initiated and independent practice.</p>
+  
+
+  
+
+  
+    
+    <div class="detail-linear-layout">
+      
+      
+      <div class="detail-content-text">
+        <p>Echo is a game-based therapeutic system designed specifically for children with dysarthria—a motor speech disorder that affects articulation. Traditional speech therapy often requires constant supervision from therapists or parents, making it difficult for children to practice independently.</p>
+<p>The system transforms repetitive speech exercises into engaging game mechanics, allowing children to control game elements through their voice. This approach not only makes therapy more enjoyable but also empowers children to practice on their own, building confidence and autonomy.</p>
+<p>Through extensive research with speech therapists and children with dysarthria, I identified key pain points in current therapy methods and designed a solution that addresses both therapeutic effectiveness and user engagement.</p>
+<p>The project involved designing the interaction model, developing physical prototypes using Arduino and sensors, creating game mechanics in Processing, and conducting user testing sessions with children and therapists.</p>
+
+      </div>
+
+      
+      
+      <div class="detail-section">
+        <h3 class="detail-subheading">Tools & Technologies</h3>
+        <div class="detail-tags">
+          Arduino, Processing, Physical Computing, User Research, Prototyping
+        </div>
+      </div>
+      
+
+      
+      
+      <div class="detail-section">
+        <h3 class="detail-subheading">Outcomes & Impact</h3>
+        <ul class="detail-list">
+          
+          <li>Increased practice time by 200% through self-initiated sessions</li>
+          
+          <li>Improved engagement scores from 3.2/5 to 4.6/5 in user testing</li>
+          
+          <li>Featured at Kerala State Institute of Design graduation showcase</li>
+          
+          <li>Positive feedback from 5 speech therapists and 8 children with dysarthria</li>
+          
+        </ul>
+      </div>
+      
+
+    </div>
+  
+
+</div>
+
+  </main>
+  
+  <footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2024 Balaji Ramasamy</p>
+  </div>
+</footer>
+
+  
+  <!-- Parallax effect script -->
+  <script>
+    // Simple parallax effect for homepage hero
+    if (document.querySelector('.parallax-hero')) {
+      const background = document.querySelector('[data-parallax="background"]');
+      const content = document.querySelector('[data-parallax="content"]');
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      
+      window.addEventListener('scroll', function() {
+        const scrollY = window.scrollY;
+        
+        // Parallax effect
+        if (background) {
+          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
+        }
+        if (content) {
+          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
+        }
+        
+        // Fade out scroll indicator
+        if (scrollIndicator) {
+          const opacity = Math.max(0, 1 - (scrollY / 200));
+          scrollIndicator.style.opacity = opacity;
+        }
+      });
+    }
+  </script>
+</body>
+</html>

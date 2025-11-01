@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HDFC Credila - Education Loan Platform Redesign - Balaji Ramasamy</title>
+  <meta name="description" content="Complete redesign of HDFC Credila&#39;s web interface for education loan services.">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="site-nav">
+  <div class="container">
+    <a href="/" class="site-logo">Balaji Ramasamy</a>
+    
+    
+    <ul class="nav-links desktop-menu">
+      <li><a href="/work/" class="active">Work</a></li>
+      <li><a href="/teach/" class="">Teach</a></li>
+      <li><a href="/information/" class="">Information</a></li>
+    </ul>
+    
+    
+    <button class="mobile-menu-button" aria-label="Toggle menu">
+      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  
+  
+  <div class="mobile-menu">
+    <div class="container">
+      <ul class="mobile-menu-links">
+        <li><a href="/work/" class="active">Work</a></li>
+        <li><a href="/teach/" class="">Teach</a></li>
+        <li><a href="/information/" class="">Information</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('active');
+        menuButton.classList.toggle('active');
+      });
+    }
+  });
+</script>
+
+  
+  <main>
+    
+<div class="container" style="padding-top: 48px; padding-bottom: 80px;">
+  
+  <a href="/work/" class="btn-link btn-back" style="margin-bottom: 64px;">Back to Work</a>
+
+  
+  
+  
+  
+  <div class="detail-meta-inline">
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Role:</span>
+      <span class="meta-value">Product Designer</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Type:</span>
+      <span class="meta-value">FinTech / Web Platform</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Year:</span>
+      <span class="meta-value">2021</span>
+    </div>
+    
+
+    
+    <div class="meta-item-inline">
+      <span class="meta-label">Duration:</span>
+      <span class="meta-value">Aug 2021 - Dec 2021</span>
+    </div>
+    
+
+    
+  </div>
+  
+
+  
+  
+  <h1 class="detail-title">HDFC Credila - Education Loan Platform Redesign</h1>
+  
+
+  
+  
+  <p class="detail-description">Complete redesign of HDFC Credila&#39;s web interface for education loan services.</p>
+  
+
+  
+
+  
+    
+    <div class="detail-linear-layout">
+      
+      
+      <div class="detail-content-text">
+        <p>HDFC Credila is India's leading education loan provider. The existing platform had usability issues, complex navigation, and outdated visual design that created friction in the loan application process.</p>
+<p>I led the complete redesign of the web platform, focusing on simplifying the loan application journey, improving information architecture, and creating a more trustworthy and approachable visual language.</p>
+<p>The project involved extensive user research with students and parents, competitive analysis of fintech platforms, creating user journey maps, wireframing, prototyping, and conducting usability testing sessions.</p>
+<p>Working closely with the HumanX team and HDFC Credila stakeholders, we created a design system that balanced business requirements with user needs, ensuring the platform was both conversion-optimized and user-friendly.</p>
+
+      </div>
+
+      
+      
+      <div class="detail-section">
+        <h3 class="detail-subheading">Tools & Technologies</h3>
+        <div class="detail-tags">
+          Figma, User Research, Prototyping, Design Systems, Usability Testing
+        </div>
+      </div>
+      
+
+      
+      
+      <div class="detail-section">
+        <h3 class="detail-subheading">Outcomes & Impact</h3>
+        <ul class="detail-list">
+          
+          <li>Reduced loan application completion time by 35%</li>
+          
+          <li>Increased conversion rate from 12% to 18%</li>
+          
+          <li>Improved user satisfaction scores from 6.8/10 to 8.4/10</li>
+          
+          <li>Successfully launched and implemented across the platform</li>
+          
+        </ul>
+      </div>
+      
+
+    </div>
+  
+
+</div>
+
+  </main>
+  
+  <footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2024 Balaji Ramasamy</p>
+  </div>
+</footer>
+
+  
+  <!-- Parallax effect script -->
+  <script>
+    // Simple parallax effect for homepage hero
+    if (document.querySelector('.parallax-hero')) {
+      const background = document.querySelector('[data-parallax="background"]');
+      const content = document.querySelector('[data-parallax="content"]');
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      
+      window.addEventListener('scroll', function() {
+        const scrollY = window.scrollY;
+        
+        // Parallax effect
+        if (background) {
+          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
+        }
+        if (content) {
+          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
+        }
+        
+        // Fade out scroll indicator
+        if (scrollIndicator) {
+          const opacity = Math.max(0, 1 - (scrollY / 200));
+          scrollIndicator.style.opacity = opacity;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
