@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Work - Balaji Ramasamy</title>
-  <meta name="description" content="Interaction Designer and Mechatronics Engineer with five years of experience spanning industry and academia">
+  <meta name="description" content="Balaji Ramasamy is a designer, mechatronics engineer, researcher and educator exploring design, technology, craft and human experience.">
   
   <!-- Custom CSS -->
   <link rel="stylesheet" href="/css/styles.css">
@@ -20,13 +20,15 @@
     
     
     <ul class="nav-links desktop-menu">
+      <li><a href="/research/" class="">Research</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
       <li><a href="/work/" class="active">Work</a></li>
-      <li><a href="/teach/" class="">Teach</a></li>
-      <li><a href="/information/" class="">Information</a></li>
+      <li><a href="/teach/" class="">Teaching</a></li>
+      <li><a href="/information/" class="">About</a></li>
     </ul>
     
     
-    <button class="mobile-menu-button" aria-label="Toggle menu">
+    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
       <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <line x1="3" y1="12" x2="21" y2="12"></line>
         <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -40,12 +42,14 @@
   </div>
   
   
-  <div class="mobile-menu">
+  <div id="mobile-navigation" class="mobile-menu">
     <div class="container">
       <ul class="mobile-menu-links">
-        <li><a href="/work/" class="active">Work</a></li>
-        <li><a href="/teach/" class="">Teach</a></li>
-        <li><a href="/information/" class="">Information</a></li>
+        <li><a href="/research/" class="">Research</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
+      <li><a href="/work/" class="active">Work</a></li>
+        <li><a href="/teach/" class="">Teaching</a></li>
+        <li><a href="/information/" class="">About</a></li>
       </ul>
     </div>
   </div>
@@ -61,6 +65,7 @@
       menuButton.addEventListener('click', function() {
         mobileMenu.classList.toggle('active');
         menuButton.classList.toggle('active');
+        menuButton.setAttribute('aria-expanded', String(menuButton.classList.contains('active')));
       });
     }
   });
@@ -69,70 +74,71 @@
   
   <main>
     
-<div class="container" style="padding-top: 48px; padding-bottom: 80px;">
+<div class="container portfolio-page">
+  <header class="portfolio-page-header"><p class="portfolio-kicker">Work / Portfolio</p><h1>Design in practice.</h1><p class="portfolio-lead">Selected projects across digital products, interaction design and physical experiences.</p></header>
 
   
   <section class="section">
-    <p>Almost all of my work projects are confidential. Here's the list of some of my work. We can always have a chat, if you want to know more about my process.</p>
+    <p>A selection of projects I can share publicly. Some professional engagements remain confidential.</p>
     <div class="works-grid-3col">
       
       <article class="work-card">
         <a href="/works/amazon-minitv/" class="work-card-image">
-          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=800&amp;h=800&amp;fit=crop" alt="Amazon miniTV">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=800&amp;h=800&amp;fit=crop" alt="Illustrative image for Amazon miniTV" loading="lazy">
         </a>
         <h3>Amazon miniTV</h3>
         <p class="work-card-description">Designing a free streaming service for Amazon&#39;s mobile app with personalized content discovery and seamless viewing experience.</p>
-        <p class="work-card-meta">2022 • </p>
+        <p class="work-card-meta">2022</p>
         <a href="/works/amazon-minitv/" class="btn-link btn-link-internal">View Project</a>
       </article>
       
       <article class="work-card">
         <a href="/works/setu-app/" class="work-card-image">
-          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&amp;h=800&amp;fit=crop" alt="Setu Banking App">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&amp;h=800&amp;fit=crop" alt="Illustrative image for Setu Banking App" loading="lazy">
         </a>
         <h3>Setu Banking App</h3>
         <p class="work-card-description">A modern digital banking experience focused on simplicity, transparency, and financial wellness for young professionals.</p>
-        <p class="work-card-meta">2022 • </p>
+        <p class="work-card-meta">2022</p>
         <a href="/works/setu-app/" class="btn-link btn-link-internal">View Project</a>
       </article>
       
       <article class="work-card">
         <a href="/works/hdfc-credila-redesign/" class="work-card-image">
-          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600" alt="HDFC Credila - Education Loan Platform Redesign">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600" alt="Illustrative image for HDFC Credila - Education Loan Platform Redesign" loading="lazy">
         </a>
         <h3>HDFC Credila - Education Loan Platform Redesign</h3>
         <p class="work-card-description">Complete redesign of HDFC Credila&#39;s web interface for education loan services.</p>
-        <p class="work-card-meta">2021 • FinTech / Web Platform</p>
+        <p class="work-card-meta">2021 · FinTech / Web Platform</p>
         <a href="/works/hdfc-credila-redesign/" class="btn-link btn-link-internal">View Project</a>
       </article>
       
       <article class="work-card">
         <a href="/works/kredily-hrms/" class="work-card-image">
-          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&amp;h=800&amp;fit=crop" alt="Kredily HRMS">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&amp;h=800&amp;fit=crop" alt="Illustrative image for Kredily HRMS" loading="lazy">
         </a>
         <h3>Kredily HRMS</h3>
         <p class="work-card-description">Streamlining human resource management for small and medium businesses with an intuitive, all-in-one platform.</p>
-        <p class="work-card-meta">2021 • </p>
+        <p class="work-card-meta">2021</p>
         <a href="/works/kredily-hrms/" class="btn-link btn-link-internal">View Project</a>
       </article>
       
       <article class="work-card">
         <a href="/works/echo-therapy-aid/" class="work-card-image">
-          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600" alt="Echo - Therapy Aid for Dysarthria">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600" alt="Illustrative image for Echo - Therapy Aid for Dysarthria" loading="lazy">
         </a>
         <h3>Echo - Therapy Aid for Dysarthria</h3>
         <p class="work-card-description">A game-based therapeutic system designed for children with dysarthria that empowers self-initiated and independent practice.</p>
-        <p class="work-card-meta">2020 • Healthcare / Interaction Design</p>
+        <p class="work-card-meta">2020 · Healthcare / Interaction Design</p>
         <a href="/works/echo-therapy-aid/" class="btn-link btn-link-internal">View Project</a>
       </article>
       
       <article class="work-card">
         <a href="/works/theyyam-interactive-exhibit/" class="work-card-image">
-          <img src="https://images.unsplash.com/photo-1578321272176-b7bbc0679853?w=600" alt="Theyyam Interactive Exhibit">
+          <img src="https://images.unsplash.com/photo-1578321272176-b7bbc0679853?w=600" alt="Illustrative image for Theyyam Interactive Exhibit" loading="lazy">
         </a>
         <h3>Theyyam Interactive Exhibit</h3>
         <p class="work-card-description">A cultural experience project exploring traditional Kerala art through interactive installation.</p>
-        <p class="work-card-meta">2019 • Installation / Cultural Heritage</p>
+        <p class="work-card-meta">2019 · Installation / Cultural Heritage</p>
         <a href="/works/theyyam-interactive-exhibit/" class="btn-link btn-link-internal">View Project</a>
       </article>
       
@@ -142,11 +148,7 @@
 
   </main>
   
-  <footer class="site-footer">
-  <div class="container">
-    <p>&copy; 2024 Balaji Ramasamy</p>
-  </div>
-</footer>
+  <footer class="site-footer"><div class="container portfolio-footer"><p>&copy; Balaji Ramasamy</p><a href="/information/">About this practice ↗</a></div></footer>
 
   
   <!-- Parallax effect script -->

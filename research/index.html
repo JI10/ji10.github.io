@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research - Balaji Ramasamy</title>
+  <meta name="description" content="Research into traditional craft processes as methods of constructing electronic circuits.">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="site-nav">
+  <div class="container">
+    <a href="/" class="site-logo">Balaji Ramasamy</a>
+    
+    
+    <ul class="nav-links desktop-menu">
+      <li><a href="/research/" class="active">Research</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
+      <li><a href="/work/" class="">Work</a></li>
+      <li><a href="/teach/" class="">Teaching</a></li>
+      <li><a href="/information/" class="">About</a></li>
+    </ul>
+    
+    
+    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
+      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  
+  
+  <div id="mobile-navigation" class="mobile-menu">
+    <div class="container">
+      <ul class="mobile-menu-links">
+        <li><a href="/research/" class="active">Research</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
+      <li><a href="/work/" class="">Work</a></li>
+        <li><a href="/teach/" class="">Teaching</a></li>
+        <li><a href="/information/" class="">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('active');
+        menuButton.classList.toggle('active');
+        menuButton.setAttribute('aria-expanded', String(menuButton.classList.contains('active')));
+      });
+    }
+  });
+</script>
+
+  
+  <main>
+    
+<div class="container portfolio-page">
+  <header class="portfolio-page-header">
+    <p class="portfolio-kicker">Research / Ongoing PhD inquiry</p>
+    <h1>Craft as a method of making electronic circuits.</h1>
+    <p class="portfolio-lead">What can traditional craft processes teach us about the construction of electronics?</p>
+  </header>
+  <section class="portfolio-reading-grid">
+    <h2>Research focus</h2>
+    <div><p>My PhD research investigates traditional craft processes as methods of constructing electronic circuits. The inquiry brings material practices, fabrication and electronics into conversation, asking how making processes might shape the design and construction of circuits.</p><p>The emphasis is on the construction process itself: how materials and techniques can be explored, documented and evaluated as potential approaches to electronic fabrication.</p></div>
+  </section>
+  <section class="portfolio-reading-grid">
+    <h2>Questions guiding the work</h2>
+    <div><ol class="portfolio-question-list"><li>Which characteristics of traditional craft processes might be useful for constructing circuits?</li><li>How might material choices and fabrication decisions influence the properties of the resulting circuits?</li><li>How can design research document and communicate both the possibilities and limitations of these approaches?</li></ol></div>
+  </section>
+  <section class="portfolio-reading-grid">
+    <h2>From research to possible futures</h2>
+    <div><p>Alongside the core research, I use design fiction as a way to identify possible future applications and communicate why craft-based circuit construction could matter. The Expressive Objects collection explores this space through speculative everyday objects.</p><p>These concepts are a separate exploratory activity, not evidence of successful fabrication or validated electronic performance.</p><a href="/experiments/" class="portfolio-link">Explore Expressive Objects <span aria-hidden="true">↗</span></a></div>
+  </section>
+</div>
+
+  </main>
+  
+  <footer class="site-footer"><div class="container portfolio-footer"><p>&copy; Balaji Ramasamy</p><a href="/information/">About this practice ↗</a></div></footer>
+
+  
+  <!-- Parallax effect script -->
+  <script>
+    // Simple parallax effect for homepage hero
+    if (document.querySelector('.parallax-hero')) {
+      const background = document.querySelector('[data-parallax="background"]');
+      const content = document.querySelector('[data-parallax="content"]');
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      
+      window.addEventListener('scroll', function() {
+        const scrollY = window.scrollY;
+        
+        // Parallax effect
+        if (background) {
+          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
+        }
+        if (content) {
+          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
+        }
+        
+        // Fade out scroll indicator
+        if (scrollIndicator) {
+          const opacity = Math.max(0, 1 - (scrollY / 200));
+          scrollIndicator.style.opacity = opacity;
+        }
+      });
+    }
+  </script>
+</body>
+</html>

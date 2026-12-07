@@ -20,13 +20,15 @@
     
     
     <ul class="nav-links desktop-menu">
+      <li><a href="/research/" class="">Research</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
       <li><a href="/work/" class="active">Work</a></li>
-      <li><a href="/teach/" class="">Teach</a></li>
-      <li><a href="/information/" class="">Information</a></li>
+      <li><a href="/teach/" class="">Teaching</a></li>
+      <li><a href="/information/" class="">About</a></li>
     </ul>
     
     
-    <button class="mobile-menu-button" aria-label="Toggle menu">
+    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
       <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
         <line x1="3" y1="12" x2="21" y2="12"></line>
         <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -40,12 +42,14 @@
   </div>
   
   
-  <div class="mobile-menu">
+  <div id="mobile-navigation" class="mobile-menu">
     <div class="container">
       <ul class="mobile-menu-links">
-        <li><a href="/work/" class="active">Work</a></li>
-        <li><a href="/teach/" class="">Teach</a></li>
-        <li><a href="/information/" class="">Information</a></li>
+        <li><a href="/research/" class="">Research</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
+      <li><a href="/work/" class="active">Work</a></li>
+        <li><a href="/teach/" class="">Teaching</a></li>
+        <li><a href="/information/" class="">About</a></li>
       </ul>
     </div>
   </div>
@@ -61,6 +65,7 @@
       menuButton.addEventListener('click', function() {
         mobileMenu.classList.toggle('active');
         menuButton.classList.toggle('active');
+        menuButton.setAttribute('aria-expanded', String(menuButton.classList.contains('active')));
       });
     }
   });
@@ -813,11 +818,7 @@
 
   </main>
   
-  <footer class="site-footer">
-  <div class="container">
-    <p>&copy; 2024 Balaji Ramasamy</p>
-  </div>
-</footer>
+  <footer class="site-footer"><div class="container portfolio-footer"><p>&copy; Balaji Ramasamy</p><a href="/information/">About this practice ↗</a></div></footer>
 
   
   <!-- Parallax effect script -->

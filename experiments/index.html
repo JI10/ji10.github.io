@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiments - Balaji Ramasamy</title>
+  <meta name="description" content="Design fiction and speculative objects exploring material forms of interaction.">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="site-nav">
+  <div class="container">
+    <a href="/" class="site-logo">Balaji Ramasamy</a>
+    
+    
+    <ul class="nav-links desktop-menu">
+      <li><a href="/research/" class="">Research</a></li>
+      <li><a href="/experiments/" class="active">Experiments</a></li>
+      <li><a href="/work/" class="">Work</a></li>
+      <li><a href="/teach/" class="">Teaching</a></li>
+      <li><a href="/information/" class="">About</a></li>
+    </ul>
+    
+    
+    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
+      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  
+  
+  <div id="mobile-navigation" class="mobile-menu">
+    <div class="container">
+      <ul class="mobile-menu-links">
+        <li><a href="/research/" class="">Research</a></li>
+      <li><a href="/experiments/" class="active">Experiments</a></li>
+      <li><a href="/work/" class="">Work</a></li>
+        <li><a href="/teach/" class="">Teaching</a></li>
+        <li><a href="/information/" class="">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('active');
+        menuButton.classList.toggle('active');
+        menuButton.setAttribute('aria-expanded', String(menuButton.classList.contains('active')));
+      });
+    }
+  });
+</script>
+
+  
+  <main>
+    
+<div class="container portfolio-page">
+  <header class="portfolio-page-header">
+    <p class="portfolio-kicker">Experiments / Design fiction</p>
+    <h1>What if everyday objects could speak softly?</h1>
+    <p class="portfolio-lead">What if physical objects were as dynamic, adaptive and interactive as digital interfaces?</p>
+  </header>
+  <section class="portfolio-experiment-hero">
+    <img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/home-atmosphere.webp" alt="Concept illustration of a future home with expressive everyday objects" width="1200" height="700">
+    <div><p class="portfolio-kicker">MEIY · The Truth by Design</p><h2>Expressive Objects</h2><p>An imagined storefront from 2032, exploring household objects that communicate through shape, colour, texture and light.</p><a class="portfolio-link" href="https://ji10.github.io/meiy-2032/">Visit the design-fiction storefront <span aria-hidden="true">↗</span></a></div>
+  </section>
+  <section class="portfolio-reading-grid">
+    <h2>Material as interface</h2>
+    <div><p>We already interpret the physical condition of objects: a dirty cup invites washing; a cracked cup asks us to consider repair or replacement. What if these same material cues could become deliberately responsive?</p><p>MEIY imagines a quieter kind of technology, where a lamp, chair, plant pot or phone communicates through changes in its physical presence rather than relying exclusively on screen notifications.</p></div>
+  </section>
+  <section class="portfolio-section" aria-labelledby="collection-title">
+    <div class="portfolio-section-heading"><h2 id="collection-title">Objects from 2032</h2><span>Concept illustrations</span></div>
+    <div class="portfolio-object-grid">
+      
+      <a href="https://ji10.github.io/meiy-2032/products/companion.html" class="portfolio-object"><img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/companion-card.webp" alt="Concept rendering of COMPANION" loading="lazy" width="600" height="600"><h3>COMPANION <span aria-hidden="true">↗</span></h3><p>Shape-shifting phone</p></a>
+      
+      <a href="https://ji10.github.io/meiy-2032/products/luma.html" class="portfolio-object"><img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/luma-card.webp" alt="Concept rendering of LUMA" loading="lazy" width="600" height="600"><h3>LUMA <span aria-hidden="true">↗</span></h3><p>Adaptive table lamp</p></a>
+      
+      <a href="https://ji10.github.io/meiy-2032/products/nest.html" class="portfolio-object"><img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/nest-card.webp" alt="Concept rendering of NEST" loading="lazy" width="600" height="600"><h3>NEST <span aria-hidden="true">↗</span></h3><p>Responsive chair</p></a>
+      
+      <a href="https://ji10.github.io/meiy-2032/products/nava.html" class="portfolio-object"><img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/nava-card.webp" alt="Concept rendering of NĀVA" loading="lazy" width="600" height="600"><h3>NĀVA <span aria-hidden="true">↗</span></h3><p>Attentive plant pot</p></a>
+      
+      <a href="https://ji10.github.io/meiy-2032/products/dora.html" class="portfolio-object"><img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/dora-card.webp" alt="Concept rendering of DŌRA" loading="lazy" width="600" height="600"><h3>DŌRA <span aria-hidden="true">↗</span></h3><p>Adaptive door</p></a>
+      
+      <a href="https://ji10.github.io/meiy-2032/products/flow.html" class="portfolio-object"><img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/flow-card.webp" alt="Concept rendering of FLOW" loading="lazy" width="600" height="600"><h3>FLOW <span aria-hidden="true">↗</span></h3><p>Adaptive water tap</p></a>
+      
+      <a href="https://ji10.github.io/meiy-2032/products/hearth.html" class="portfolio-object"><img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/hearth-card.webp" alt="Concept rendering of HEARTH" loading="lazy" width="600" height="600"><h3>HEARTH <span aria-hidden="true">↗</span></h3><p>Adaptive cooking pot</p></a>
+      
+      <a href="https://ji10.github.io/meiy-2032/products/koka.html" class="portfolio-object"><img src="https://raw.githubusercontent.com/JI10/meiy-2032/1d1d74f02f5471e2b44bd834dee6fafe93582329/assets/koka-card.webp" alt="Concept rendering of KŌKA" loading="lazy" width="600" height="600"><h3>KŌKA <span aria-hidden="true">↗</span></h3><p>Adaptive kettle</p></a>
+      
+    </div>
+  </section>
+  <section class="portfolio-reading-grid">
+    <h2>Why design fiction?</h2>
+    <div><p>The collection acts as a design-fiction laboratory that identifies possible future applications and helps communicate why craft-based electronic circuit construction matters. Its diegetic storefront makes a speculative future tangible enough to discuss, question and critique.</p><p>The objects, behaviours and transformation sequences are speculative representations, not manufactured products or demonstrations of validated fabrication.</p><a href="/research/" class="portfolio-link">Read about the research <span aria-hidden="true">↗</span></a></div>
+  </section>
+</div>
+
+  </main>
+  
+  <footer class="site-footer"><div class="container portfolio-footer"><p>&copy; Balaji Ramasamy</p><a href="/information/">About this practice ↗</a></div></footer>
+
+  
+  <!-- Parallax effect script -->
+  <script>
+    // Simple parallax effect for homepage hero
+    if (document.querySelector('.parallax-hero')) {
+      const background = document.querySelector('[data-parallax="background"]');
+      const content = document.querySelector('[data-parallax="content"]');
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      
+      window.addEventListener('scroll', function() {
+        const scrollY = window.scrollY;
+        
+        // Parallax effect
+        if (background) {
+          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
+        }
+        if (content) {
+          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
+        }
+        
+        // Fade out scroll indicator
+        if (scrollIndicator) {
+          const opacity = Math.max(0, 1 - (scrollY / 200));
+          scrollIndicator.style.opacity = opacity;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
