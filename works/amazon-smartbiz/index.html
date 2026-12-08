@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon SmartBiz - Balaji Ramasamy</title>
+  <meta name="description" content="An online store builder that helps Indian businesses create a storefront and manage how they sell directly to customers.">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css?v=20261209">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="site-nav">
+  <div class="container">
+    <a href="/" class="site-logo">Balaji Ramasamy</a>
+    
+    
+    <ul class="nav-links desktop-menu">
+      <li><a href="/work/" class="active">Featured Work</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
+      <li><a href="/teach/" class="">Teaching</a></li>
+      <li><a href="/information/" class="">About</a></li>
+    </ul>
+    
+    
+    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
+      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  
+  
+  <div id="mobile-navigation" class="mobile-menu">
+    <div class="container">
+      <ul class="mobile-menu-links">
+      <li><a href="/work/" class="active">Featured Work</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
+        <li><a href="/teach/" class="">Teaching</a></li>
+        <li><a href="/information/" class="">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('active');
+        menuButton.classList.toggle('active');
+        menuButton.setAttribute('aria-expanded', String(menuButton.classList.contains('active')));
+      });
+    }
+  });
+</script>
+
+  
+  <main>
+    
+
+<article class="container case-page">
+  <a href="/work/" class="case-back">Featured work</a>
+  <header class="case-header">
+    <div class="case-title-block">
+      <p class="portfolio-kicker">Client work / HumanX</p>
+      <h1>Amazon SmartBiz</h1>
+      <p class="case-description">An online store builder that helps Indian businesses create a storefront and manage how they sell directly to customers.</p>
+    </div>
+    <dl class="case-meta">
+      <div><dt>Studio</dt><dd>HumanX</dd></div>
+      
+      
+      <div><dt>Discipline</dt><dd>E-commerce / Interface design</dd></div>
+      <div><dt>Role</dt><dd>UI design</dd></div>
+    </dl>
+  </header>
+  
+    
+    <figure class="agency-figure">
+      <img src="https://m.media-amazon.com/images/G/31/smartcommerce/v2/Hero_Image.png" alt="Amazon SmartBiz showing an online storefront on a phone and laptop" decoding="async">
+      <figcaption>Product imagery from Amazon Smart Commerce</figcaption>
+    </figure>
+    
+    
+    <section class="case-narrative" aria-label="Project overview">
+      <h2>Project overview</h2>
+      <div class="agency-story"><h3>A storefront for independent sellers</h3>
+<p>Amazon SmartBiz helps small businesses create a branded online store without coding. A seller can set up a site, list products and manage the storefront from the same service.</p>
+<h3>From setting up shop to fulfilling orders</h3>
+<p>Getting a store online is one part of selling directly. Merchants also need to take payments, track orders and arrange delivery. SmartBiz brings those tasks together with the website and catalogue tools, so sellers can manage the work that follows a purchase.</p>
+</div>
+    </section>
+    
+    
+    <div class="agency-image-grid">
+      
+      <figure class="agency-figure">
+        <img src="https://m.media-amazon.com/images/G/31/smartcommerce/v2/payments_v2.png" alt="Amazon SmartBiz payment options" loading="lazy" decoding="async">
+        <figcaption>Amazon SmartBiz payment options · Product imagery from Amazon Smart Commerce</figcaption>
+      </figure>
+      
+      <figure class="agency-figure">
+        <img src="https://m.media-amazon.com/images/G/31/smartcommerce/v2/integrated-section-4.png" alt="Amazon SmartBiz merchant tools" loading="lazy" decoding="async">
+        <figcaption>Amazon SmartBiz merchant tools · Product imagery from Amazon Smart Commerce</figcaption>
+      </figure>
+      
+    </div>
+    
+    <section class="case-agency">
+      <h2>My role</h2>
+      <div><p>I worked on UI design for Amazon SmartBiz as part of the HumanX team.</p>
+      
+      
+      <a class="portfolio-link case-external" href="https://smartcommerce.amazon.in/smartbiz" target="_blank" rel="noopener">Visit Amazon SmartBiz <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  
+  <a class="case-back case-back-bottom" href="/work/">Back to Featured Work</a>
+</article>
+
+
+  </main>
+  
+  <footer class="site-footer"><div class="container portfolio-footer"><p>&copy; Balaji Ramasamy</p><a href="/information/">About this practice <span aria-hidden="true">↗</span></a></div></footer>
+
+  
+  <!-- Parallax effect script -->
+  <script>
+    // Simple parallax effect for homepage hero
+    if (document.querySelector('.parallax-hero')) {
+      const background = document.querySelector('[data-parallax="background"]');
+      const content = document.querySelector('[data-parallax="content"]');
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      
+      window.addEventListener('scroll', function() {
+        const scrollY = window.scrollY;
+        
+        // Parallax effect
+        if (background) {
+          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
+        }
+        if (content) {
+          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
+        }
+        
+        // Fade out scroll indicator
+        if (scrollIndicator) {
+          const opacity = Math.max(0, 1 - (scrollY / 200));
+          scrollIndicator.style.opacity = opacity;
+        }
+      });
+    }
+  </script>
+</body>
+</html>

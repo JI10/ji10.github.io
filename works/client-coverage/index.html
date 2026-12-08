@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Coverage - Balaji Ramasamy</title>
+  <meta name="description" content="A credit management system that helps banks track their loan portfolios, credit exposures and risk ratings.">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css?v=20261209">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+  <nav class="site-nav">
+  <div class="container">
+    <a href="/" class="site-logo">Balaji Ramasamy</a>
+    
+    
+    <ul class="nav-links desktop-menu">
+      <li><a href="/work/" class="active">Featured Work</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
+      <li><a href="/teach/" class="">Teaching</a></li>
+      <li><a href="/information/" class="">About</a></li>
+    </ul>
+    
+    
+    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
+      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  
+  
+  <div id="mobile-navigation" class="mobile-menu">
+    <div class="container">
+      <ul class="mobile-menu-links">
+      <li><a href="/work/" class="active">Featured Work</a></li>
+      <li><a href="/experiments/" class="">Experiments</a></li>
+        <li><a href="/teach/" class="">Teaching</a></li>
+        <li><a href="/information/" class="">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Mobile menu toggle
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener('click', function() {
+        mobileMenu.classList.toggle('active');
+        menuButton.classList.toggle('active');
+        menuButton.setAttribute('aria-expanded', String(menuButton.classList.contains('active')));
+      });
+    }
+  });
+</script>
+
+  
+  <main>
+    
+
+<article class="container case-page">
+  <a href="/work/" class="case-back">Featured work</a>
+  <header class="case-header">
+    <div class="case-title-block">
+      <p class="portfolio-kicker">Client work / Reckonsys</p>
+      <h1>Client Coverage</h1>
+      <p class="case-description">A credit management system that helps banks track their loan portfolios, credit exposures and risk ratings.</p>
+    </div>
+    <dl class="case-meta">
+      <div><dt>Studio</dt><dd>Reckonsys</dd></div>
+      
+      
+      <div><dt>Discipline</dt><dd>Financial software / UX and UI</dd></div>
+      <div><dt>Role</dt><dd>UI and UX design</dd></div>
+    </dl>
+  </header>
+  
+    
+    
+    <section class="case-narrative" aria-label="Project overview">
+      <h2>Project overview</h2>
+      <div class="agency-story"><h3>Keeping portfolio and credit information in view</h3>
+<p>Bank teams need to see what they have lent, where they are exposed and how individual borrowers are rated. Client Coverage brings those views together with information used to review credit proposals and approvals.</p>
+<h3>Designing the workflow</h3>
+<p>A person reviewing a loan may need to move between a portfolio view, a borrower’s exposure and the details behind a decision. I worked on the flows and interface mockups that made those relationships visible in the product.</p>
+</div>
+    </section>
+    
+    
+    <section class="case-agency">
+      <h2>My role</h2>
+      <div><p>I helped take Client Coverage from concept to MVP at Reckonsys through research, user flows and interface mockups.</p>
+      
+      <a class="portfolio-link case-external" href="https://www.reckonsys.com/works/" target="_blank" rel="noopener">Explore Reckonsys's work <span aria-hidden="true">↗</span></a>
+      
+      </div>
+    </section>
+  
+  <a class="case-back case-back-bottom" href="/work/">Back to Featured Work</a>
+</article>
+
+
+  </main>
+  
+  <footer class="site-footer"><div class="container portfolio-footer"><p>&copy; Balaji Ramasamy</p><a href="/information/">About this practice <span aria-hidden="true">↗</span></a></div></footer>
+
+  
+  <!-- Parallax effect script -->
+  <script>
+    // Simple parallax effect for homepage hero
+    if (document.querySelector('.parallax-hero')) {
+      const background = document.querySelector('[data-parallax="background"]');
+      const content = document.querySelector('[data-parallax="content"]');
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      
+      window.addEventListener('scroll', function() {
+        const scrollY = window.scrollY;
+        
+        // Parallax effect
+        if (background) {
+          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
+        }
+        if (content) {
+          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
+        }
+        
+        // Fade out scroll indicator
+        if (scrollIndicator) {
+          const opacity = Math.max(0, 1 - (scrollY / 200));
+          scrollIndicator.style.opacity = opacity;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
