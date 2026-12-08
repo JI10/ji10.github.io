@@ -173,6 +173,7 @@ collections:
       # Basic Information
       - { label: "Title", name: "title", widget: "string", required: true }
       - { label: "Description", name: "description", widget: "text", required: true }
+      - { label: "Course Overview", name: "courseOverview", widget: "text", required: false }
       
       # Meta Information
       - { label: "Institution", name: "institution", widget: "string", required: false }
@@ -184,6 +185,17 @@ collections:
       
       # Main Content
       - { label: "Body", name: "body", widget: "markdown", required: false, hint: "Main content (used in linear layout)" }
+
+      - { label: "Student Projects Introduction", name: "studentProjectsIntro", widget: "text", required: false }
+      - label: "Student Projects"
+        name: "studentProjects"
+        widget: "list"
+        required: false
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Description", name: "description", widget: "text" }
+          - { label: "Image", name: "image", widget: "image", required: false }
+          - { label: "Image Description", name: "alt", widget: "string", required: false }
       
       # Learning Objectives
       - label: "Learning Objectives"
