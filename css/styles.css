@@ -1342,3 +1342,28 @@ h1,h2,h3,h4,h5 { color: var(--ink); }
 }
 
 .case-chapter { grid-column: 1 / -1; font-weight: 500; font-size: 19px; color: #617361; padding: 20px 0 8px; border-bottom: 1px solid var(--line); margin: 0; }
+
+/* Featured projects and studio case studies */
+.featured-project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 28px; }
+.featured-project { min-width: 0; }
+.featured-project h3 { font-size: clamp(22px, 2.6vw, 32px); font-weight: 500; margin-bottom: 8px; }
+.featured-project > p:not(.portfolio-kicker) { max-width: 53ch; }
+.featured-project-image { display: grid; place-items: center; aspect-ratio: 16 / 10; background: var(--sage); border-radius: 4px; overflow: hidden; margin-bottom: 20px; }
+.featured-project:nth-child(even) .featured-project-image { background: var(--sand); }
+.featured-project-image img { display: block; width: 90%; height: 86%; object-fit: contain; }
+.featured-project-image img[src$=".svg"] { width: min(65%, 265px); }
+.featured-project-text-cover { color: var(--ink); font-size: clamp(26px, 5vw, 54px); letter-spacing: -.04em; }
+.agency-figure { background: var(--paper-deep); padding: 26px; margin: 32px auto; text-align: center; }
+.agency-figure img { display: block; width: auto; max-width: 100%; max-height: 560px; margin: auto; }
+.agency-figure img[src$=".svg"] { width: min(100%, 260px); }
+.agency-figure figcaption { color: var(--muted); font-size: 13px; margin-top: 14px; }
+.agency-image-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.agency-image-grid .agency-figure { width: 100%; min-width: 0; }
+.agency-story h3 { font-weight: 500; margin-bottom: 10px; }
+.agency-story p + h3 { margin-top: 24px; }
+.portfolio-project-row.home-explore-row { grid-template-columns: 1fr auto; }
+@media (max-width: 640px) {
+  .featured-project-grid, .agency-image-grid { grid-template-columns: 1fr; }
+  .agency-figure { padding: 16px; }
+  .agency-image-grid .agency-figure { margin: 12px auto; }
+}
