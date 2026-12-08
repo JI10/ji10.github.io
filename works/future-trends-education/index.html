@@ -7,7 +7,7 @@
   <meta name="description" content="Information design exploring how students choose courses and educational opportunities in South India.">
   
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="/css/styles.css?v=featured-work">
+  <link rel="stylesheet" href="/css/styles.css?v=featured-work-links">
   
   <!-- Preconnect to Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +20,7 @@
     
     
     <ul class="nav-links desktop-menu">
-      <li><a href="/work/" class="">Featured Work</a></li>
+      <li><a href="/#featured-work">Featured Work</a></li>
       <li><a href="/experiments/" class="active">Experiments</a></li>
       <li><a href="/teach/" class="">Teaching</a></li>
       <li><a href="/information/" class="">About</a></li>
@@ -44,7 +44,7 @@
   <div id="mobile-navigation" class="mobile-menu">
     <div class="container">
       <ul class="mobile-menu-links">
-      <li><a href="/work/" class="">Featured Work</a></li>
+      <li><a href="/#featured-work">Featured Work</a></li>
       <li><a href="/experiments/" class="active">Experiments</a></li>
         <li><a href="/teach/" class="">Teaching</a></li>
         <li><a href="/information/" class="">About</a></li>
@@ -60,10 +60,20 @@
     const mobileMenu = document.querySelector('.mobile-menu');
     
     if (menuButton && mobileMenu) {
+      function setMenuOpen(open) {
+        mobileMenu.classList.toggle('active', open);
+        menuButton.classList.toggle('active', open);
+        menuButton.setAttribute('aria-expanded', String(open));
+      }
+
       menuButton.addEventListener('click', function() {
-        mobileMenu.classList.toggle('active');
-        menuButton.classList.toggle('active');
-        menuButton.setAttribute('aria-expanded', String(menuButton.classList.contains('active')));
+        setMenuOpen(!menuButton.classList.contains('active'));
+      });
+
+      mobileMenu.addEventListener('click', function(event) {
+        if (event.target.closest('a')) {
+          setMenuOpen(false);
+        }
       });
     }
   });

@@ -7,7 +7,7 @@
   <meta name="description" content="Balaji Ramasamy is an interaction designer, mechatronics engineer and design educator based in India.">
   
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="/css/styles.css?v=featured-work">
+  <link rel="stylesheet" href="/css/styles.css?v=featured-work-links">
   
   <!-- Preconnect to Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,7 +20,7 @@
     
     
     <ul class="nav-links desktop-menu">
-      <li><a href="/work/" class="">Featured Work</a></li>
+      <li><a href="/#featured-work">Featured Work</a></li>
       <li><a href="/experiments/" class="">Experiments</a></li>
       <li><a href="/teach/" class="">Teaching</a></li>
       <li><a href="/information/" class="">About</a></li>
@@ -44,7 +44,7 @@
   <div id="mobile-navigation" class="mobile-menu">
     <div class="container">
       <ul class="mobile-menu-links">
-      <li><a href="/work/" class="">Featured Work</a></li>
+      <li><a href="/#featured-work">Featured Work</a></li>
       <li><a href="/experiments/" class="">Experiments</a></li>
         <li><a href="/teach/" class="">Teaching</a></li>
         <li><a href="/information/" class="">About</a></li>
@@ -60,10 +60,20 @@
     const mobileMenu = document.querySelector('.mobile-menu');
     
     if (menuButton && mobileMenu) {
+      function setMenuOpen(open) {
+        mobileMenu.classList.toggle('active', open);
+        menuButton.classList.toggle('active', open);
+        menuButton.setAttribute('aria-expanded', String(open));
+      }
+
       menuButton.addEventListener('click', function() {
-        mobileMenu.classList.toggle('active');
-        menuButton.classList.toggle('active');
-        menuButton.setAttribute('aria-expanded', String(menuButton.classList.contains('active')));
+        setMenuOpen(!menuButton.classList.contains('active'));
+      });
+
+      mobileMenu.addEventListener('click', function(event) {
+        if (event.target.closest('a')) {
+          setMenuOpen(false);
+        }
       });
     }
   });
@@ -78,37 +88,50 @@
     <h1>Design across disciplines.</h1>
     <p class="portfolio-lead">I design digital products and teach design at DJ Academy of Design in Coimbatore. My work explores how people interact with objects, information and spaces.</p>
   </header>
-  <section class="portfolio-section featured-work" aria-labelledby="featured-title">
+  <section id="featured-work" class="portfolio-section featured-work" aria-labelledby="featured-title">
     <div class="portfolio-section-heading">
       <h2 id="featured-title">Featured work</h2>
-      <a href="/work/" class="portfolio-link">All featured work</a>
     </div>
     <ul class="featured-project-list" role="list">
   
   
   
-  <li class="featured-project">
-    <a class="featured-project-title" href="https://www.humanx.io/work/minitv">Amazon miniTV <span aria-hidden="true">↗</span></a>
+  
+  
+  <li id="amazon-minitv" class="featured-project">
+    <h3 class="featured-project-title">Amazon miniTV</h3>
     <div>
       <p class="featured-project-description">An interface for discovering shows and picking up where viewers left off on Amazon India’s streaming service.</p>
       <dl class="featured-project-role">
         <dt>Role</dt>
         <dd>UI design at HumanX</dd>
       </dl>
+      <div class="featured-project-links">
+        <a class="portfolio-link" href="https://www.humanx.io/work/minitv" aria-label="Case study for Amazon miniTV">Case study <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://www.amazon.in/minitv" aria-label="Website for Amazon miniTV">Website <span aria-hidden="true">↗</span></a>
+      </div>
+      
     </div>
   </li>
   
   
   
   
-  <li class="featured-project">
-    <a class="featured-project-title" href="https://www.humanx.io/work/setu-app">Setu Nutrition <span aria-hidden="true">↗</span></a>
+  
+  
+  <li id="setu-app" class="featured-project">
+    <h3 class="featured-project-title">Setu Nutrition</h3>
     <div>
       <p class="featured-project-description">An app for building a daily supplement routine, tracking progress and reordering.</p>
       <dl class="featured-project-role">
         <dt>Role</dt>
         <dd>UI design at HumanX</dd>
       </dl>
+      <div class="featured-project-links">
+        <a class="portfolio-link" href="https://www.humanx.io/work/setu-app" aria-label="Case study for Setu Nutrition">Case study <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://setu.in/" aria-label="Website for Setu Nutrition">Website <span aria-hidden="true">↗</span></a>
+      </div>
+      
     </div>
   </li>
   
@@ -139,14 +162,29 @@
   
   
   
-  <li class="featured-project">
-    <a class="featured-project-title" href="https://smartcommerce.amazon.in/smartbiz">Amazon SmartBiz <span aria-hidden="true">↗</span></a>
+  
+  
+  <li id="amazon-smartbiz" class="featured-project">
+    <h3 class="featured-project-title">Amazon SmartBiz</h3>
     <div>
       <p class="featured-project-description">An online store builder that helps Indian businesses sell directly to customers.</p>
       <dl class="featured-project-role">
         <dt>Role</dt>
         <dd>UI design at HumanX</dd>
       </dl>
+      <div class="featured-project-links">
+        <a class="portfolio-link" href="#amazon-smartbiz-case" aria-label="Case study for Amazon SmartBiz">Case study</a>
+        <a class="portfolio-link" href="https://smartcommerce.amazon.in/smartbiz" aria-label="Website for Amazon SmartBiz">Website <span aria-hidden="true">↗</span></a>
+      </div>
+      
+      <section id="amazon-smartbiz-case" class="featured-project-case" tabindex="-1" aria-labelledby="amazon-smartbiz-case-title">
+        <h4 id="amazon-smartbiz-case-title">Amazon SmartBiz case study</h4>
+        <p>Amazon SmartBiz helps small businesses create a branded online store without coding. A seller can set up a site, list products and manage the storefront from the same service.</p>
+<p>Getting a store online is one part of selling directly. Merchants also need to take payments, track orders and arrange delivery. SmartBiz brings those tasks together with the website and catalogue tools, so sellers can manage the work that follows a purchase.</p>
+
+        <a class="portfolio-link" href="#amazon-smartbiz">Close case study</a>
+      </section>
+      
     </div>
   </li>
   
@@ -155,14 +193,29 @@
   
   
   
-  <li class="featured-project">
-    <a class="featured-project-title" href="/works/client-coverage/">Client Coverage</a>
+  
+  
+  <li id="client-coverage" class="featured-project">
+    <h3 class="featured-project-title">Client Coverage</h3>
     <div>
       <p class="featured-project-description">A tool that helps banks track loan portfolios, credit exposure and risk ratings.</p>
       <dl class="featured-project-role">
         <dt>Role</dt>
         <dd>UI and UX design at Reckonsys</dd>
       </dl>
+      <div class="featured-project-links">
+        <a class="portfolio-link" href="#client-coverage-case" aria-label="Case study for Client Coverage">Case study</a>
+        <a class="portfolio-link" href="https://web.archive.org/web/20260811104419/https://clientcoverage.com/" aria-label="Website archive for Client Coverage">Website archive <span aria-hidden="true">↗</span></a>
+      </div>
+      
+      <section id="client-coverage-case" class="featured-project-case" tabindex="-1" aria-labelledby="client-coverage-case-title">
+        <h4 id="client-coverage-case-title">Client Coverage case study</h4>
+        <p>Bank teams need to see what they have lent, where they are exposed and how individual borrowers are rated. Client Coverage brings those views together with information used to review credit proposals and approvals.</p>
+<p>A person reviewing a loan may need to move between a portfolio view, a borrower’s exposure and the details behind a decision. I worked on the flows and interface mockups that made those relationships visible in the product.</p>
+
+        <a class="portfolio-link" href="#client-coverage">Close case study</a>
+      </section>
+      
     </div>
   </li>
   
@@ -171,28 +224,50 @@
   
   
   
-  <li class="featured-project">
-    <a class="featured-project-title" href="/works/hdfc-credila-redesign/">HDFC Credila</a>
+  
+  
+  <li id="hdfc-credila-redesign" class="featured-project">
+    <h3 class="featured-project-title">HDFC Credila</h3>
     <div>
       <p class="featured-project-description">A website redesign for students exploring and applying for education loans.</p>
       <dl class="featured-project-role">
         <dt>Role</dt>
         <dd>UX and web interface design at HumanX</dd>
       </dl>
+      <div class="featured-project-links">
+        <a class="portfolio-link" href="#hdfc-credila-redesign-case" aria-label="Case study for HDFC Credila">Case study</a>
+        <a class="portfolio-link" href="https://www.credila.com/" aria-label="Website for HDFC Credila">Website <span aria-hidden="true">↗</span></a>
+      </div>
+      
+      <section id="hdfc-credila-redesign-case" class="featured-project-case" tabindex="-1" aria-labelledby="hdfc-credila-redesign-case-title">
+        <h4 id="hdfc-credila-redesign-case-title">HDFC Credila case study</h4>
+        <p>Students considering an education loan need to understand the options and decide what to do next. The brief was to redesign the full web interface, from the information prospective applicants consult to the steps that lead into an application.</p>
+<p>I used market research and user needs to guide what information the redesigned website should prioritise and how applicants could move through it. The redesign was my postgraduate graduation project at the Kerala State Institute of Design, completed at HumanX.</p>
+
+        <a class="portfolio-link" href="#hdfc-credila-redesign">Close case study</a>
+      </section>
+      
     </div>
   </li>
   
   
   
   
-  <li class="featured-project">
-    <a class="featured-project-title" href="https://kredily.com/">Kredily HRMS <span aria-hidden="true">↗</span></a>
+  
+  
+  <li id="kredily-hrms" class="featured-project">
+    <h3 class="featured-project-title">Kredily HRMS</h3>
     <div>
       <p class="featured-project-description">An HR platform for managing employee records, attendance, leave and payroll.</p>
       <dl class="featured-project-role">
         <dt>Role</dt>
         <dd>UI and UX design at Reckonsys</dd>
       </dl>
+      <div class="featured-project-links">
+        <a class="portfolio-link" href="https://cdn2.f-cdn.com/files/download/229345741/Reckonsys%20PPT1.pdf#page=15" aria-label="Case study for Kredily HRMS">Case study <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://kredily.com/" aria-label="Website for Kredily HRMS">Website <span aria-hidden="true">↗</span></a>
+      </div>
+      
     </div>
   </li>
   
