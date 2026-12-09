@@ -100,11 +100,16 @@
   text-underline-offset: .2em;
 }
 
-.about-sidebar-links a span {
+.about-design :is(.about-sidebar-links, .portfolio-footer) a span[aria-hidden="true"] {
   display: inline-block;
+  width: 13px;
+  height: 13px;
   margin-inline-start: 2px;
-  font-size: 11px;
   color: var(--about-secondary);
+  vertical-align: -.1em;
+  font-size: 0;
+  background: currentColor;
+  mask: url('/images/home/project-arrow.svg') center / contain no-repeat;
 }
 
 .about-prose {
