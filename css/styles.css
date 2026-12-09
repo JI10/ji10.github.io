@@ -1665,7 +1665,6 @@ button:focus-visible {
 }
 
 .site-section-heading h2,
-.experiment-group > h2,
 .course-projects h2,
 .course-sequence h2,
 .case-narrative h2,
@@ -1725,12 +1724,13 @@ button:focus-visible {
   text-decoration: none;
 }
 
-.media-card-link:hover h3 {
+.media-card-link:hover :is(h3, .media-card-title) {
   text-decoration: underline;
   text-underline-offset: .15em;
 }
 
 .media-card h3,
+.media-card-title,
 .featured-project-title,
 .course-directory-title {
   display: block;
@@ -1763,17 +1763,6 @@ button:focus-visible {
   margin: 7px 0 0;
   font-size: 14px;
   line-height: 1.55;
-}
-
-.experiment-group {
-  display: grid;
-  grid-template-columns: minmax(95px, 140px) minmax(0, 1fr);
-  align-items: start;
-  gap: clamp(16px, 3vw, 40px);
-}
-
-.experiment-group + .experiment-group {
-  margin-top: var(--section-gap);
 }
 
 .featured-project-list {
@@ -1958,7 +1947,6 @@ button:focus-visible {
     display: grid;
   }
 
-  .experiment-group,
   .case-narrative {
     grid-template-columns: minmax(0, 1fr);
     gap: 12px;
