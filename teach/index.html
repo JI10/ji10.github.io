@@ -5,82 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Teaching - Balaji Ramasamy</title>
   <meta name="description" content="Balaji Ramasamy is an interaction designer, mechatronics engineer and design educator based in India.">
-  
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="/css/styles.css?v=teaching-detail">
-  
-  <!-- Preconnect to Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="/css/styles.css?v=editorial">
   
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="Main navigation">
   <div class="container">
-    
     <a href="/" class="site-logo">Balaji Ramasamy</a>
-    
-    
-    
-    <ul class="nav-links desktop-menu">
+    <ul class="nav-links">
       <li><a href="/#featured-work">Featured Work</a></li>
-      <li><a href="/experiments/" class="">Experiments</a></li>
-      <li><a href="/teach/" class="active">Teaching</a></li>
-      <li><a href="/information/" class="">About</a></li>
+      <li><a href="/experiments/">Experiments</a></li>
+      <li><a href="/teach/" class="active" aria-current="page">Teaching</a></li>
+      <li><a href="/information/">About</a></li>
     </ul>
-    
-    
-    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
-      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <line x1="3" y1="12" x2="21" y2="12"></line>
-        <line x1="3" y1="6" x2="21" y2="6"></line>
-        <line x1="3" y1="18" x2="21" y2="18"></line>
-      </svg>
-      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </button>
-  </div>
-  
-  
-  <div id="mobile-navigation" class="mobile-menu">
-    <div class="container">
-      <ul class="mobile-menu-links">
-      <li><a href="/#featured-work">Featured Work</a></li>
-      <li><a href="/experiments/" class="">Experiments</a></li>
-        <li><a href="/teach/" class="active">Teaching</a></li>
-        <li><a href="/information/" class="">About</a></li>
-      </ul>
-    </div>
   </div>
 </nav>
-
-<script>
-  // Mobile menu toggle
-  document.addEventListener('DOMContentLoaded', function() {
-    const menuButton = document.querySelector('.mobile-menu-button');
-    const mobileMenu = document.querySelector('.mobile-menu');
-    
-    if (menuButton && mobileMenu) {
-      function setMenuOpen(open) {
-        mobileMenu.classList.toggle('active', open);
-        menuButton.classList.toggle('active', open);
-        menuButton.setAttribute('aria-expanded', String(open));
-      }
-
-      menuButton.addEventListener('click', function() {
-        setMenuOpen(!menuButton.classList.contains('active'));
-      });
-
-      mobileMenu.addEventListener('click', function(event) {
-        if (event.target.closest('a')) {
-          setMenuOpen(false);
-        }
-      });
-    }
-  });
-</script>
 
   
   <main>
@@ -90,133 +32,69 @@
     <h1>Teaching</h1>
     <p class="portfolio-lead">Courses and workshops at DJ Academy of Design in Coimbatore. Students learn by observing how people use everyday things and making prototypes to try out their ideas.</p>
   </header>
+  <ul class="course-directory" role="list">
   
+  <li class="course-directory-item">
+    <a href="/teach/applied-ergonomics/" class="course-directory-link">
+      <div>
+        <span class="course-directory-title">Applied Ergonomics</span>
+        <p class="course-directory-duration">Two weeks</p>
+      </div>
+      <p class="course-directory-description">A course in observing how people use everyday objects and designing for a wider range of bodies and abilities.</p>
+      <span class="link-arrow" aria-hidden="true"></span>
+    </a>
+  </li>
   
-  <section style="margin-bottom: 64px;">
-    <h2 style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; margin-bottom: 48px; color: var(--ink); text-transform: uppercase;">Courses and workshops</h2>
-    
-    <div style="display: flex; flex-direction: column; gap: 64px;">
-      
-      <article class="course-item">
-        <div style="display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 32px;">
-          
-          <div class="course-info">
-            <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 8px; color: var(--ink);">
-              <a href="/teach/applied-ergonomics/" style="text-decoration: none; color: inherit;">Applied Ergonomics</a>
-            </h3>
-            <p class="course-meta" style="color: var(--muted); font-size: 14px; margin-bottom: 16px; font-weight: 400;">DJ Academy of Design · Two weeks</p>
-            <a href="/teach/applied-ergonomics/" class="btn-link btn-link-internal" style="display: inline-flex; align-items: center; gap: 4px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 400;">View course</a>
-          </div>
-          
-          
-          <div>
-            <p class="course-description" style="font-size: 16px; line-height: 1.6; color: #4d554c; font-weight: 400; margin-bottom: 0;">A course in observing how people use everyday objects and designing for a wider range of bodies and abilities.</p>
-          </div>
-        </div>
-      </article>
-      
-      <article class="course-item">
-        <div style="display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 32px;">
-          
-          <div class="course-info">
-            <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 8px; color: var(--ink);">
-              <a href="/teach/information-data-visualization/" style="text-decoration: none; color: inherit;">Information &amp; Data Visualization</a>
-            </h3>
-            <p class="course-meta" style="color: var(--muted); font-size: 14px; margin-bottom: 16px; font-weight: 400;">DJ Academy of Design · 10 days</p>
-            <a href="/teach/information-data-visualization/" class="btn-link btn-link-internal" style="display: inline-flex; align-items: center; gap: 4px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 400;">View course</a>
-          </div>
-          
-          
-          <div>
-            <p class="course-description" style="font-size: 16px; line-height: 1.6; color: #4d554c; font-weight: 400; margin-bottom: 0;">Four assignments in making instructions, editorial ideas and research clearer through visual design.</p>
-          </div>
-        </div>
-      </article>
-      
-      <article class="course-item">
-        <div style="display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 32px;">
-          
-          <div class="course-info">
-            <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 8px; color: var(--ink);">
-              <a href="/teach/interaction-design-international-week/" style="text-decoration: none; color: inherit;">Designing Meaning</a>
-            </h3>
-            <p class="course-meta" style="color: var(--muted); font-size: 14px; margin-bottom: 16px; font-weight: 400;">DJ Academy of Design · 5 days</p>
-            <a href="/teach/interaction-design-international-week/" class="btn-link btn-link-internal" style="display: inline-flex; align-items: center; gap: 4px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 400;">View course</a>
-          </div>
-          
-          
-          <div>
-            <p class="course-description" style="font-size: 16px; line-height: 1.6; color: #4d554c; font-weight: 400; margin-bottom: 0;">An International Week workshop on how sensory interactions with physical objects can help people connect.</p>
-          </div>
-        </div>
-      </article>
-      
-      <article class="course-item">
-        <div style="display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 32px;">
-          
-          <div class="course-info">
-            <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 8px; color: var(--ink);">
-              <a href="/teach/prototyping-with-electronics/" style="text-decoration: none; color: inherit;">Electronics as Materials</a>
-            </h3>
-            <p class="course-meta" style="color: var(--muted); font-size: 14px; margin-bottom: 16px; font-weight: 400;">DJ Academy of Design · 9 days</p>
-            <a href="/teach/prototyping-with-electronics/" class="btn-link btn-link-internal" style="display: inline-flex; align-items: center; gap: 4px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 400;">View course</a>
-          </div>
-          
-          
-          <div>
-            <p class="course-description" style="font-size: 16px; line-height: 1.6; color: #4d554c; font-weight: 400; margin-bottom: 0;">An open elective in building expressive and functional physical interfaces with sensors, actuators and the Raspberry Pi Pico.</p>
-          </div>
-        </div>
-      </article>
-      
-    </div>
-  </section>
-
+  <li class="course-directory-item">
+    <a href="/teach/information-data-visualization/" class="course-directory-link">
+      <div>
+        <span class="course-directory-title">Information &amp; Data Visualization</span>
+        <p class="course-directory-duration">10 days</p>
+      </div>
+      <p class="course-directory-description">Four assignments in making instructions, editorial ideas and research clearer through visual design.</p>
+      <span class="link-arrow" aria-hidden="true"></span>
+    </a>
+  </li>
+  
+  <li class="course-directory-item">
+    <a href="/teach/interaction-design-international-week/" class="course-directory-link">
+      <div>
+        <span class="course-directory-title">Designing Meaning</span>
+        <p class="course-directory-duration">5 days</p>
+      </div>
+      <p class="course-directory-description">An International Week workshop on how sensory interactions with physical objects can help people connect.</p>
+      <span class="link-arrow" aria-hidden="true"></span>
+    </a>
+  </li>
+  
+  <li class="course-directory-item">
+    <a href="/teach/prototyping-with-electronics/" class="course-directory-link">
+      <div>
+        <span class="course-directory-title">Electronics as Materials</span>
+        <p class="course-directory-duration">9 days</p>
+      </div>
+      <p class="course-directory-description">An open elective in building expressive and functional physical interfaces with sensors, actuators and the Raspberry Pi Pico.</p>
+      <span class="link-arrow" aria-hidden="true"></span>
+    </a>
+  </li>
+  
+</ul>
 
 </div>
 
-<style>
-  @media (max-width: 768px) {
-    .course-item > div {
-      grid-template-columns: 1fr !important;
-      gap: 24px !important;
-    }
-  }
-</style>
-
   </main>
   
-  
-<footer class="site-footer"><div class="container portfolio-footer"><p>&copy; Balaji Ramasamy</p><a href="/information/">About this practice <span aria-hidden="true">↗</span></a></div></footer>
+  <footer id="contact" class="site-footer">
+  <div class="container portfolio-footer">
+    <p>&copy; Balaji Ramasamy</p>
+    <ul class="footer-links" aria-label="Contact and profiles" role="list">
+      <li><a href="mailto:r.balaji@live.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/balajidesigner/">LinkedIn</a></li>
+      <li><a href="https://www.behance.net/ji10">Behance</a></li>
+    </ul>
+  </div>
+</footer>
 
-
   
-  <!-- Parallax effect script -->
-  <script>
-    // Simple parallax effect for homepage hero
-    if (document.querySelector('.parallax-hero')) {
-      const background = document.querySelector('[data-parallax="background"]');
-      const content = document.querySelector('[data-parallax="content"]');
-      const scrollIndicator = document.querySelector('.scroll-indicator');
-      
-      window.addEventListener('scroll', function() {
-        const scrollY = window.scrollY;
-        
-        // Parallax effect
-        if (background) {
-          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
-        }
-        if (content) {
-          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
-        }
-        
-        // Fade out scroll indicator
-        if (scrollIndicator) {
-          const opacity = Math.max(0, 1 - (scrollY / 200));
-          scrollIndicator.style.opacity = opacity;
-        }
-      });
-    }
-  </script>
 </body>
 </html>

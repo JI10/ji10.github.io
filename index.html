@@ -5,116 +5,202 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home - Balaji Ramasamy</title>
   <meta name="description" content="Balaji Ramasamy is an interaction designer, mechatronics engineer and design educator based in India.">
-  
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="/css/styles.css?v=teaching-detail">
-  
-  <!-- Preconnect to Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="/css/styles.css?v=editorial">
   
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Nunito+Sans:wght@400;700&amp;family=Work+Sans:wght@400;500&amp;display=swap">
-  <link rel="stylesheet" href="/css/home-design.css?v=2">
+  <link rel="stylesheet" href="/css/home-design.css?v=editorial">
   
 </head>
 <body class="home-design">
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="Main navigation">
   <div class="container">
-    
-    <a href="/#featured-work" class="site-logo">Projects</a>
-    
-    
-    
-    <ul class="nav-links desktop-menu">
-      
-      <li><a href="/experiments/" class="">Experiments</a></li>
-      <li><a href="/teach/" class="">Teach</a></li>
-      <li><a href="/information/" class="">About</a></li>
+    <a href="/" class="site-logo">Balaji Ramasamy</a>
+    <ul class="nav-links">
+      <li><a href="/#featured-work">Featured Work</a></li>
+      <li><a href="/experiments/">Experiments</a></li>
+      <li><a href="/teach/">Teaching</a></li>
+      <li><a href="/information/">About</a></li>
     </ul>
-    
-    
-    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
-      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <line x1="3" y1="12" x2="21" y2="12"></line>
-        <line x1="3" y1="6" x2="21" y2="6"></line>
-        <line x1="3" y1="18" x2="21" y2="18"></line>
-      </svg>
-      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </button>
-  </div>
-  
-  
-  <div id="mobile-navigation" class="mobile-menu">
-    <div class="container">
-      <ul class="mobile-menu-links">
-      
-      <li><a href="/experiments/" class="">Experiments</a></li>
-        <li><a href="/teach/" class="">Teach</a></li>
-        <li><a href="/information/" class="">About</a></li>
-      </ul>
-    </div>
   </div>
 </nav>
-
-<script>
-  // Mobile menu toggle
-  document.addEventListener('DOMContentLoaded', function() {
-    const menuButton = document.querySelector('.mobile-menu-button');
-    const mobileMenu = document.querySelector('.mobile-menu');
-    
-    if (menuButton && mobileMenu) {
-      function setMenuOpen(open) {
-        mobileMenu.classList.toggle('active', open);
-        menuButton.classList.toggle('active', open);
-        menuButton.setAttribute('aria-expanded', String(open));
-      }
-
-      menuButton.addEventListener('click', function() {
-        setMenuOpen(!menuButton.classList.contains('active'));
-      });
-
-      mobileMenu.addEventListener('click', function(event) {
-        if (event.target.closest('a')) {
-          setMenuOpen(false);
-        }
-      });
-    }
-  });
-</script>
 
   
   <main>
     
-<header class="home-section">
-  <div class="home-frame home-hero">
-    <h1>
-      <span>New Media Artist</span>
-      <span>Experience Designer</span>
-    </h1>
-    <div class="home-portrait">
-      <img src="/images/home/balaji.png" width="194" height="200" alt="Portrait of Balaji Ramasamy" fetchpriority="high">
+<div class="container portfolio-page home-page">
+  <header class="home-intro">
+    <div class="home-intro-copy">
+      <h1>I help to create experiences people love.</h1>
+      <p class="portfolio-lead">I’m Balaji Ramasamy, a new media artist, experience designer and educator. My practice spans digital products, physical objects and learning.</p>
+      <a class="home-hero-link" href="#featured-work"><span class="link-arrow" aria-hidden="true"></span>View featured work</a>
     </div>
-    <div class="home-hero-end">
-      <a href="#featured-work" class="home-scroll" aria-label="Go to Featured Work">
-        <img src="/images/home/down-arrow.svg" width="120" height="120" alt="">
-      </a>
-      <p class="home-hero-statement">I help to create experiences people love.</p>
-      <p class="home-hero-name">
-        <span>Balaji</span><span>Ramasamy</span>
-      </p>
-    </div>
-  </div>
-</header>
+    <img class="home-portrait" src="/images/home/balaji.png" width="260" height="260" alt="Portrait of Balaji Ramasamy" fetchpriority="high">
+  </header>
 
-<section id="featured-work" class="home-section" aria-labelledby="featured-title">
-  <div class="home-frame home-section-title">
-    <h2 id="featured-title">Featured Works</h2>
-    <p>A selection of my product and interface design work at HumanX and Reckonsys. <a href="#contact">Get in touch</a> if you’d like to hear more about my process.</p>
-  </div>
-  <div class="home-section home-frame">
+  <section id="featured-experiments" class="site-section" aria-labelledby="experiments-title">
+    <div class="site-section-heading">
+      <h2 id="experiments-title">Featured Experiments</h2>
+      <a href="/experiments/" class="portfolio-link">All experiments <span class="link-arrow" aria-hidden="true"></span></a>
+    </div>
+    <div class="media-grid">
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <article class="media-card">
+        <a href="/works/theyyam-interactive-exhibit/" class="media-card-link">
+          <img class="media-card-image" src="/works/theyyam-interactive-exhibit/assets/01.webp" width="1400" height="808" alt="" loading="lazy" decoding="async">
+          <h3>Theyyam Installation</h3>
+        </a>
+      </article>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <article class="media-card">
+        <a href="/works/deviai/" class="media-card-link">
+          <img class="media-card-image" src="/works/deviai/assets/cover.webp" width="808" height="632" alt="" loading="lazy" decoding="async">
+          <h3>devi.ai</h3>
+        </a>
+      </article>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <article class="media-card">
+        <a href="/works/transito/" class="media-card-link">
+          <img class="media-card-image" src="/works/transito/assets/cover.webp" width="808" height="632" alt="" loading="lazy" decoding="async">
+          <h3>transito.</h3>
+        </a>
+      </article>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+  </section>
+
+  <section id="featured-work" class="site-section" aria-labelledby="featured-title">
+    <div class="site-section-heading">
+      <h2 id="featured-title">Featured Work</h2>
+    </div>
+    <p class="section-note">A selection of my product and interface design work at HumanX and Reckonsys. <a class="portfolio-link" href="#contact">Get in touch</a> if you’d like to hear more about my process.</p>
     <ul class="featured-project-list" role="list">
   
   
@@ -122,12 +208,7 @@
   
   
   <li id="amazon-minitv" class="featured-project">
-    
-    <h3 class="featured-project-title">
-      
-      <img src="/images/home/amazon-minitv.png" width="158" height="32" alt="Amazon miniTV">
-      
-    </h3>
+    <h3 class="featured-project-title">Amazon miniTV</h3>
     <div>
       <p class="featured-project-description">An interface for discovering shows and picking up where viewers left off on Amazon India’s streaming service.</p>
       <dl class="featured-project-role">
@@ -135,8 +216,8 @@
         <dd>UI design at HumanX</dd>
       </dl>
       <div class="featured-project-links">
-        <a class="portfolio-link" href="https://www.humanx.io/work/minitv" aria-label="Case study for Amazon miniTV">Case study <span aria-hidden="true">↗</span></a>
-        <a class="portfolio-link" href="https://www.amazon.in/minitv" aria-label="Website for Amazon miniTV">Website <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://www.humanx.io/work/minitv" aria-label="Case study for Amazon miniTV">Case study <span class="link-arrow" aria-hidden="true"></span></a>
+        <a class="portfolio-link" href="https://www.amazon.in/minitv" aria-label="Website for Amazon miniTV">Website <span class="link-arrow" aria-hidden="true"></span></a>
       </div>
       
     </div>
@@ -148,12 +229,7 @@
   
   
   <li id="setu-app" class="featured-project">
-    
-    <h3 class="featured-project-title">
-      
-      <img src="/images/home/setu.png" width="32" height="32" alt="Setu Nutrition">
-      
-    </h3>
+    <h3 class="featured-project-title">Setu Nutrition</h3>
     <div>
       <p class="featured-project-description">An app for building a daily supplement routine, tracking progress and reordering.</p>
       <dl class="featured-project-role">
@@ -161,8 +237,8 @@
         <dd>UI design at HumanX</dd>
       </dl>
       <div class="featured-project-links">
-        <a class="portfolio-link" href="https://www.humanx.io/work/setu-app" aria-label="Case study for Setu Nutrition">Case study <span aria-hidden="true">↗</span></a>
-        <a class="portfolio-link" href="https://setu.in/" aria-label="Website for Setu Nutrition">Website <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://www.humanx.io/work/setu-app" aria-label="Case study for Setu Nutrition">Case study <span class="link-arrow" aria-hidden="true"></span></a>
+        <a class="portfolio-link" href="https://setu.in/" aria-label="Website for Setu Nutrition">Website <span class="link-arrow" aria-hidden="true"></span></a>
       </div>
       
     </div>
@@ -198,12 +274,7 @@
   
   
   <li id="amazon-smartbiz" class="featured-project">
-    
-    <h3 class="featured-project-title">
-      
-      Amazon SmartBiz
-      
-    </h3>
+    <h3 class="featured-project-title">Amazon SmartBiz</h3>
     <div>
       <p class="featured-project-description">An online store builder that helps Indian businesses sell directly to customers.</p>
       <dl class="featured-project-role">
@@ -212,7 +283,7 @@
       </dl>
       <div class="featured-project-links">
         <a class="portfolio-link" href="#amazon-smartbiz-case" aria-label="Case study for Amazon SmartBiz">Case study</a>
-        <a class="portfolio-link" href="https://smartcommerce.amazon.in/smartbiz" aria-label="Website for Amazon SmartBiz">Website <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://smartcommerce.amazon.in/smartbiz" aria-label="Website for Amazon SmartBiz">Website <span class="link-arrow" aria-hidden="true"></span></a>
       </div>
       
       <section id="amazon-smartbiz-case" class="featured-project-case" tabindex="-1" aria-labelledby="amazon-smartbiz-case-title">
@@ -234,12 +305,7 @@
   
   
   <li id="client-coverage" class="featured-project">
-    
-    <h3 class="featured-project-title">
-      
-      Client Coverage
-      
-    </h3>
+    <h3 class="featured-project-title">Client Coverage</h3>
     <div>
       <p class="featured-project-description">A tool that helps banks track loan portfolios, credit exposure and risk ratings.</p>
       <dl class="featured-project-role">
@@ -248,7 +314,7 @@
       </dl>
       <div class="featured-project-links">
         <a class="portfolio-link" href="#client-coverage-case" aria-label="Case study for Client Coverage">Case study</a>
-        <a class="portfolio-link" href="https://web.archive.org/web/20260811104419/https://clientcoverage.com/" aria-label="Website archive for Client Coverage">Website archive <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://web.archive.org/web/20260811104419/https://clientcoverage.com/" aria-label="Website archive for Client Coverage">Website archive <span class="link-arrow" aria-hidden="true"></span></a>
       </div>
       
       <section id="client-coverage-case" class="featured-project-case" tabindex="-1" aria-labelledby="client-coverage-case-title">
@@ -270,12 +336,7 @@
   
   
   <li id="hdfc-credila-redesign" class="featured-project">
-    
-    <h3 class="featured-project-title">
-      
-      HDFC Credila
-      
-    </h3>
+    <h3 class="featured-project-title">HDFC Credila</h3>
     <div>
       <p class="featured-project-description">A website redesign for students exploring and applying for education loans.</p>
       <dl class="featured-project-role">
@@ -284,7 +345,7 @@
       </dl>
       <div class="featured-project-links">
         <a class="portfolio-link" href="#hdfc-credila-redesign-case" aria-label="Case study for HDFC Credila">Case study</a>
-        <a class="portfolio-link" href="https://www.credila.com/" aria-label="Website for HDFC Credila">Website <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://www.credila.com/" aria-label="Website for HDFC Credila">Website <span class="link-arrow" aria-hidden="true"></span></a>
       </div>
       
       <section id="hdfc-credila-redesign-case" class="featured-project-case" tabindex="-1" aria-labelledby="hdfc-credila-redesign-case-title">
@@ -304,12 +365,7 @@
   
   
   <li id="kredily-hrms" class="featured-project">
-    
-    <h3 class="featured-project-title">
-      
-      <img src="/images/home/kredily.png" width="83" height="32" alt="Kredily HRMS">
-      
-    </h3>
+    <h3 class="featured-project-title">Kredily HRMS</h3>
     <div>
       <p class="featured-project-description">An HR platform for managing employee records, attendance, leave and payroll.</p>
       <dl class="featured-project-role">
@@ -317,8 +373,8 @@
         <dd>UI and UX design at Reckonsys</dd>
       </dl>
       <div class="featured-project-links">
-        <a class="portfolio-link" href="https://cdn2.f-cdn.com/files/download/229345741/Reckonsys%20PPT1.pdf#page=15" aria-label="Case study for Kredily HRMS">Case study <span aria-hidden="true">↗</span></a>
-        <a class="portfolio-link" href="https://kredily.com/" aria-label="Website for Kredily HRMS">Website <span aria-hidden="true">↗</span></a>
+        <a class="portfolio-link" href="https://cdn2.f-cdn.com/files/download/229345741/Reckonsys%20PPT1.pdf#page=15" aria-label="Case study for Kredily HRMS">Case study <span class="link-arrow" aria-hidden="true"></span></a>
+        <a class="portfolio-link" href="https://kredily.com/" aria-label="Website for Kredily HRMS">Website <span class="link-arrow" aria-hidden="true"></span></a>
       </div>
       
     </div>
@@ -327,255 +383,77 @@
   
 </ul>
 
-  </div>
-</section>
+  </section>
 
-<section id="featured-experiments" class="home-section" aria-labelledby="experiments-title">
-  <div class="home-frame home-section-title home-section-heading">
-    <h2 id="experiments-title">Featured Experiments</h2>
-    <a href="/experiments/" class="home-section-link">All experiments <span aria-hidden="true">↗</span></a>
-  </div>
-  <div class="home-frame home-experiment-grid">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    <a href="/works/theyyam-interactive-exhibit/" class="home-experiment home-experiment-wide">
-      <img class="home-experiment-image" src="/works/theyyam-interactive-exhibit/assets/01.webp" width="1400" height="808" alt="" loading="lazy" decoding="async">
-      <div class="home-experiment-caption">
-        <h3>Theyyam Installation</h3>
-        <img src="/images/home/project-arrow.svg" width="24" height="24" alt="">
+  <section id="home-teaching" class="site-section" aria-labelledby="home-teaching-title">
+    <div class="site-section-heading">
+      <h2 id="home-teaching-title">Teaching</h2>
+      <a href="/teach/" class="portfolio-link">All courses <span class="link-arrow" aria-hidden="true"></span></a>
+    </div>
+    <ul class="course-directory" role="list">
+  
+  <li class="course-directory-item">
+    <a href="/teach/applied-ergonomics/" class="course-directory-link">
+      <div>
+        <span class="course-directory-title">Applied Ergonomics</span>
+        <p class="course-directory-duration">Two weeks</p>
       </div>
+      <p class="course-directory-description">A course in observing how people use everyday objects and designing for a wider range of bodies and abilities.</p>
+      <span class="link-arrow" aria-hidden="true"></span>
     </a>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    <a href="/works/deviai/" class="home-experiment">
-      <img class="home-experiment-image" src="/works/deviai/assets/cover.webp" width="808" height="632" alt="" loading="lazy" decoding="async">
-      <div class="home-experiment-caption">
-        <h3>devi.ai</h3>
-        <img src="/images/home/project-arrow.svg" width="24" height="24" alt="">
+  </li>
+  
+  <li class="course-directory-item">
+    <a href="/teach/information-data-visualization/" class="course-directory-link">
+      <div>
+        <span class="course-directory-title">Information &amp; Data Visualization</span>
+        <p class="course-directory-duration">10 days</p>
       </div>
+      <p class="course-directory-description">Four assignments in making instructions, editorial ideas and research clearer through visual design.</p>
+      <span class="link-arrow" aria-hidden="true"></span>
     </a>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    <a href="/works/transito/" class="home-experiment">
-      <img class="home-experiment-image" src="/works/transito/assets/cover.webp" width="808" height="632" alt="" loading="lazy" decoding="async">
-      <div class="home-experiment-caption">
-        <h3>transito.</h3>
-        <img src="/images/home/project-arrow.svg" width="24" height="24" alt="">
+  </li>
+  
+  <li class="course-directory-item">
+    <a href="/teach/interaction-design-international-week/" class="course-directory-link">
+      <div>
+        <span class="course-directory-title">Designing Meaning</span>
+        <p class="course-directory-duration">5 days</p>
       </div>
+      <p class="course-directory-description">An International Week workshop on how sensory interactions with physical objects can help people connect.</p>
+      <span class="link-arrow" aria-hidden="true"></span>
     </a>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  </div>
-</section>
+  </li>
+  
+  <li class="course-directory-item">
+    <a href="/teach/prototyping-with-electronics/" class="course-directory-link">
+      <div>
+        <span class="course-directory-title">Electronics as Materials</span>
+        <p class="course-directory-duration">9 days</p>
+      </div>
+      <p class="course-directory-description">An open elective in building expressive and functional physical interfaces with sensors, actuators and the Raspberry Pi Pico.</p>
+      <span class="link-arrow" aria-hidden="true"></span>
+    </a>
+  </li>
+  
+</ul>
 
-<section id="home-teaching" class="home-section" aria-labelledby="home-teaching-title">
-  <div class="home-frame home-section-title home-section-heading">
-    <h2 id="home-teaching-title">Teaching</h2>
-    <a href="/teach/" class="home-section-link">All courses <span aria-hidden="true">↗</span></a>
-  </div>
-  <ul class="home-frame home-course-list" role="list">
-    
-    <li>
-      <a class="home-course" href="/teach/applied-ergonomics/">
-        <span class="home-course-duration">Two weeks</span>
-        <h3>Applied Ergonomics</h3>
-        <p>A course in observing how people use everyday objects and designing for a wider range of bodies and abilities.</p>
-        <img src="/images/home/course-arrow.svg" width="64" height="64" alt="">
-      </a>
-    </li>
-    
-    <li>
-      <a class="home-course" href="/teach/information-data-visualization/">
-        <span class="home-course-duration">10 days</span>
-        <h3>Information &amp; Data Visualization</h3>
-        <p>Four assignments in making instructions, editorial ideas and research clearer through visual design.</p>
-        <img src="/images/home/course-arrow.svg" width="64" height="64" alt="">
-      </a>
-    </li>
-    
-    <li>
-      <a class="home-course" href="/teach/interaction-design-international-week/">
-        <span class="home-course-duration">5 days</span>
-        <h3>Designing Meaning</h3>
-        <p>An International Week workshop on how sensory interactions with physical objects can help people connect.</p>
-        <img src="/images/home/course-arrow.svg" width="64" height="64" alt="">
-      </a>
-    </li>
-    
-    <li>
-      <a class="home-course" href="/teach/prototyping-with-electronics/">
-        <span class="home-course-duration">9 days</span>
-        <h3>Electronics as Materials</h3>
-        <p>An open elective in building expressive and functional physical interfaces with sensors, actuators and the Raspberry Pi Pico.</p>
-        <img src="/images/home/course-arrow.svg" width="64" height="64" alt="">
-      </a>
-    </li>
-    
-  </ul>
-</section>
-
-<section id="contact" class="home-section" aria-labelledby="home-contact-title">
-  <div class="home-frame">
-    <h2 id="home-contact-title" class="home-contact-row">You can also find me on<br><a href="https://www.linkedin.com/in/balajidesigner/">LinkedIn</a> &amp; <a href="https://www.behance.net/ji10">Behance</a>.</h2>
-    <p class="home-contact-row">But enough about me. Why not<br><a href="mailto:r.balaji@live.com">introduce yourself?</a></p>
-  </div>
-</section>
+  </section>
+</div>
 
   </main>
   
-  
-<footer class="site-footer"><div class="home-frame home-footer"><a href="#featured-work">Projects</a></div></footer>
+  <footer id="contact" class="site-footer">
+  <div class="container portfolio-footer">
+    <p>&copy; Balaji Ramasamy</p>
+    <ul class="footer-links" aria-label="Contact and profiles" role="list">
+      <li><a href="mailto:r.balaji@live.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/balajidesigner/">LinkedIn</a></li>
+      <li><a href="https://www.behance.net/ji10">Behance</a></li>
+    </ul>
+  </div>
+</footer>
 
-
   
-  <!-- Parallax effect script -->
-  <script>
-    // Simple parallax effect for homepage hero
-    if (document.querySelector('.parallax-hero')) {
-      const background = document.querySelector('[data-parallax="background"]');
-      const content = document.querySelector('[data-parallax="content"]');
-      const scrollIndicator = document.querySelector('.scroll-indicator');
-      
-      window.addEventListener('scroll', function() {
-        const scrollY = window.scrollY;
-        
-        // Parallax effect
-        if (background) {
-          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
-        }
-        if (content) {
-          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
-        }
-        
-        // Fade out scroll indicator
-        if (scrollIndicator) {
-          const opacity = Math.max(0, 1 - (scrollY / 200));
-          scrollIndicator.style.opacity = opacity;
-        }
-      });
-    }
-  </script>
 </body>
 </html>

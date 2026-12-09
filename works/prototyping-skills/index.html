@@ -5,82 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Prototyping Skills - Balaji Ramasamy</title>
   <meta name="description" content="A collection of hands-on material and form experiments from design education.">
-  
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="/css/styles.css?v=teaching-detail">
-  
-  <!-- Preconnect to Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="/css/styles.css?v=editorial">
   
 </head>
 <body>
-  <nav class="site-nav">
+  <nav class="site-nav" aria-label="Main navigation">
   <div class="container">
-    
     <a href="/" class="site-logo">Balaji Ramasamy</a>
-    
-    
-    
-    <ul class="nav-links desktop-menu">
+    <ul class="nav-links">
       <li><a href="/#featured-work">Featured Work</a></li>
       <li><a href="/experiments/" class="active">Experiments</a></li>
-      <li><a href="/teach/" class="">Teaching</a></li>
-      <li><a href="/information/" class="">About</a></li>
+      <li><a href="/teach/">Teaching</a></li>
+      <li><a href="/information/">About</a></li>
     </ul>
-    
-    
-    <button class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-navigation">
-      <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <line x1="3" y1="12" x2="21" y2="12"></line>
-        <line x1="3" y1="6" x2="21" y2="6"></line>
-        <line x1="3" y1="18" x2="21" y2="18"></line>
-      </svg>
-      <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </button>
-  </div>
-  
-  
-  <div id="mobile-navigation" class="mobile-menu">
-    <div class="container">
-      <ul class="mobile-menu-links">
-      <li><a href="/#featured-work">Featured Work</a></li>
-      <li><a href="/experiments/" class="active">Experiments</a></li>
-        <li><a href="/teach/" class="">Teaching</a></li>
-        <li><a href="/information/" class="">About</a></li>
-      </ul>
-    </div>
   </div>
 </nav>
-
-<script>
-  // Mobile menu toggle
-  document.addEventListener('DOMContentLoaded', function() {
-    const menuButton = document.querySelector('.mobile-menu-button');
-    const mobileMenu = document.querySelector('.mobile-menu');
-    
-    if (menuButton && mobileMenu) {
-      function setMenuOpen(open) {
-        mobileMenu.classList.toggle('active', open);
-        menuButton.classList.toggle('active', open);
-        menuButton.setAttribute('aria-expanded', String(open));
-      }
-
-      menuButton.addEventListener('click', function() {
-        setMenuOpen(!menuButton.classList.contains('active'));
-      });
-
-      mobileMenu.addEventListener('click', function(event) {
-        if (event.target.closest('a')) {
-          setMenuOpen(false);
-        }
-      });
-    }
-  });
-</script>
 
   
   <main>
@@ -279,37 +221,17 @@
 
   </main>
   
-  
-<footer class="site-footer"><div class="container portfolio-footer"><p>&copy; Balaji Ramasamy</p><a href="/information/">About this practice <span aria-hidden="true">↗</span></a></div></footer>
+  <footer id="contact" class="site-footer">
+  <div class="container portfolio-footer">
+    <p>&copy; Balaji Ramasamy</p>
+    <ul class="footer-links" aria-label="Contact and profiles" role="list">
+      <li><a href="mailto:r.balaji@live.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/balajidesigner/">LinkedIn</a></li>
+      <li><a href="https://www.behance.net/ji10">Behance</a></li>
+    </ul>
+  </div>
+</footer>
 
-
   
-  <!-- Parallax effect script -->
-  <script>
-    // Simple parallax effect for homepage hero
-    if (document.querySelector('.parallax-hero')) {
-      const background = document.querySelector('[data-parallax="background"]');
-      const content = document.querySelector('[data-parallax="content"]');
-      const scrollIndicator = document.querySelector('.scroll-indicator');
-      
-      window.addEventListener('scroll', function() {
-        const scrollY = window.scrollY;
-        
-        // Parallax effect
-        if (background) {
-          background.style.transform = 'translateY(' + (scrollY * 0.5) + 'px)';
-        }
-        if (content) {
-          content.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
-        }
-        
-        // Fade out scroll indicator
-        if (scrollIndicator) {
-          const opacity = Math.max(0, 1 - (scrollY / 200));
-          scrollIndicator.style.opacity = opacity;
-        }
-      });
-    }
-  </script>
 </body>
 </html>
