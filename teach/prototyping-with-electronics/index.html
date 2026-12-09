@@ -10,8 +10,10 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
   <link rel="stylesheet" href="/css/styles.css?v=experiments-grid">
   
+  <link rel="stylesheet" href="/css/internal-pages.css">
+  
 </head>
-<body>
+<body class="internal-page">
   <nav class="site-nav" aria-label="Main navigation">
   <div class="container">
     <a href="/" class="site-logo">Balaji Ramasamy</a>
@@ -29,87 +31,88 @@
 
 
 
-<article class="container course-page">
-  <a class="case-back" href="/teach/">Teaching</a>
-
-  <header class="course-page-header">
-    <h1>Electronics as Materials</h1>
-    <p class="course-institution">DJ Academy of Design</p>
-  </header>
-
-  <div class="course-outline">
-    <div class="course-intro">
-      <p class="course-lead">An open elective in building expressive and functional physical interfaces with sensors, actuators and the Raspberry Pi Pico.</p>
-      <p>Seven Industrial Design students and seven Communication Design students worked in mixed pairs. They built circuits and wrote code to give objects behaviours they could observe and refine.</p>
-      
-      <dl class="course-facts">
-        
-        
-        <div><dt>Level</dt><dd>Third-year BDes open elective</dd></div>
-        
-        
-        
-        <div><dt>Duration</dt><dd>9 days</dd></div>
-        
-        
-        
-        <div><dt>Students</dt><dd>14</dd></div>
-        
-        
-        
-        
-        
-        
-      </dl>
-      
-    </div>
-
+<article class="container internal-shell">
+  <div class="internal-progress" aria-hidden="true"></div>
+<header class="internal-hero">
+  
+  <a class="internal-back" href="/teach/"><span aria-hidden="true">←</span> Teaching</a>
+  
+  <h1>Electronics as Materials</h1>
+  
+  <p class="internal-intro">An open elective in building expressive and functional physical interfaces with sensors, actuators and the Raspberry Pi Pico.</p>
+  
+  
+  <dl class="internal-facts">
     
-    <section class="course-sequence" aria-labelledby="course-sequence-title">
-      <h2 id="course-sequence-title">Course sequence</h2>
-      <div class="course-copy">
-        <h3>Days 1–2 · Making circuits respond</h3>
+    <div>
+      <dt>Institution</dt>
+      <dd>DJ Academy of Design</dd>
+    </div>
+    
+    <div>
+      <dt>Level</dt>
+      <dd>Third-year BDes open elective</dd>
+    </div>
+    
+    <div>
+      <dt>Duration</dt>
+      <dd>9 days</dd>
+    </div>
+    
+    <div>
+      <dt>Students</dt>
+      <dd>14</dd>
+    </div>
+    
+  </dl>
+  
+</header>
+
+
+  
+  <section class="internal-section" aria-labelledby="course-sequence-title">
+    <h2 id="course-sequence-title">Course sequence</h2>
+    <div class="internal-copy">
+      <p>Seven Industrial Design students and seven Communication Design students worked in mixed pairs. They built circuits and wrote code to give objects behaviours they could observe and refine.</p>
+      <h3>Days 1–2 · Making circuits respond</h3>
 <p>Students began with basic components, then programmed a Raspberry Pi Pico to connect an input such as a switch, light or sound to a response such as an LED or buzzer. These exercises gave each pair a working circuit they could build on.</p>
 <h3>Days 3–5 · Useless Machines</h3>
 <p>Pairs made machines with deliberately playful behaviours. Students revised the forms, circuits and timing to give each machine a distinct personality, then showed the prototypes in a gallery.</p>
 <h3>Days 6–9 · Tangible interfaces</h3>
 <p>Students then used the same tools to design a functional physical interface. They applied human–computer interaction principles such as affordances, feedback, constraints and mappings to make the controls understandable. The course ended with an exhibition of the working prototypes and a group reflection.</p>
 
-      </div>
       
       
       
-    </section>
-    
-  </div>
-
+    </div>
+  </section>
   
 
   
-  <section class="course-projects" aria-labelledby="course-projects-title">
+  <section class="internal-section" aria-labelledby="course-projects-title">
     <h2 id="course-projects-title">Student projects</h2>
-    <p class="course-projects-intro">Three Useless Machines from the course, shown as concept sketches.</p>
-    <div class="course-project-grid">
+    <p class="internal-copy">Three Useless Machines from the course, shown as concept sketches.</p>
+    <div class="internal-projects">
       
-      <article class="course-project">
+      <article class="internal-project">
         
-        <img class="course-project-image" src="/teach/prototyping-with-electronics/images/moody-happy-room.svg" alt="Concept sketch of a room with a lamp and ripples of sound." loading="lazy" decoding="async" width="600" height="400">
+        <img src="/teach/prototyping-with-electronics/images/moody-happy-room.svg" alt="Concept sketch of a room with a lamp and ripples of sound." width="600" height="400" loading="lazy" decoding="async">
         
         <h3>Moody Happy Room</h3>
         <p>A room that expresses a mood by changing its light and sound.</p>
       </article>
       
-      <article class="course-project">
+      <article class="internal-project">
         
-        <img class="course-project-image" src="/teach/prototyping-with-electronics/images/dont-touch-me-box.svg" alt="Concept sketch of a box reacting to something nearby." loading="lazy" decoding="async" width="600" height="400">
+        <img src="/teach/prototyping-with-electronics/images/dont-touch-me-box.svg" alt="Concept sketch of a box reacting to something nearby." width="600" height="400" loading="lazy" decoding="async">
         
         <h3>Don’t Touch Me Box</h3>
         <p>A box that recoils or protests when someone approaches.</p>
       </article>
       
-      <article class="course-project">
+      <article class="internal-project">
         
-        <img class="course-project-image" src="/teach/prototyping-with-electronics/images/fire-robot.svg" alt="Concept sketch of a small robot retreating toward a shelter." loading="lazy" decoding="async" width="600" height="400">
+        <img src="/teach/prototyping-with-electronics/images/fire-robot.svg" alt="Concept sketch of a small robot retreating toward a shelter." width="600" height="400" loading="lazy" decoding="async">
         
         <h3>Fire Robot</h3>
         <p>A robot that retreats and hides when it senses a flame.</p>
@@ -118,6 +121,10 @@
     </div>
   </section>
   
+
+  <footer class="internal-end">
+    <a class="internal-back" href="/teach/"><span aria-hidden="true">←</span> Back to Teaching</a>
+  </footer>
 </article>
 
   </main>
