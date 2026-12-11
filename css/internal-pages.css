@@ -219,7 +219,7 @@ p.internal-copy {
 }
 
 @media print {
-  .cv-design :is(.site-nav, .site-footer) { display: none; }
+  .cv-design :is(.site-nav, .site-footer, .internal-back) { display: none; }
   .cv-design .cv-page { width: 100%; padding: 0; }
   .cv-page .internal-hero { padding: 0 0 10pt; }
   .cv-page .internal-hero h1 { font-size: 26pt; }
