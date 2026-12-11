@@ -1947,6 +1947,10 @@ button:focus-visible {
     display: grid;
   }
 
+  .site-nav .nav-links {
+    column-gap: 10px;
+  }
+
   .case-narrative {
     grid-template-columns: minmax(0, 1fr);
     gap: 12px;
