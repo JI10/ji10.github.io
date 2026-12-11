@@ -1,8 +1,4 @@
 .home-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(160px, 1fr);
-  align-items: center;
-  gap: clamp(28px, 7vw, 104px);
   padding-block: clamp(44px, 6vw, 88px) clamp(48px, 6vw, 84px);
 }
 
@@ -61,22 +57,8 @@
   text-underline-offset: .16em;
 }
 
-.home-portrait {
-  display: block;
-  width: min(100%, 245px);
-  height: auto;
-  justify-self: start;
-  border-radius: var(--media-radius);
-}
-
 @media (max-width: 650px) {
   .home-intro {
-    grid-template-columns: 1fr;
-    gap: 24px;
     padding-block: 42px 52px;
-  }
-
-  .home-portrait {
-    width: min(40%, 142px);
   }
 }

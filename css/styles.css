@@ -1820,7 +1820,7 @@ button:focus-visible {
 
 .course-directory-link {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) 18px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
   align-items: baseline;
   column-gap: clamp(14px, 4vw, 45px);
   padding: 20px 0;
@@ -1830,8 +1830,12 @@ button:focus-visible {
   margin: 0;
 }
 
-.course-directory-link .link-arrow {
-  justify-self: end;
+.course-directory-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  font-size: 14px;
 }
 
 .course-directory-link:hover .course-directory-title {
@@ -1957,17 +1961,8 @@ button:focus-visible {
   }
 
   .course-directory-link {
-    grid-template-columns: minmax(0, 1fr) 18px;
+    grid-template-columns: minmax(0, 1fr);
     row-gap: 8px;
-  }
-
-  .course-directory-description {
-    grid-column: 1;
-  }
-
-  .course-directory-link .link-arrow {
-    grid-column: 2;
-    grid-row: 1;
   }
 }
 
